@@ -1,59 +1,8 @@
 {
-"data": "2026-11-29",
+"data": "2026-12-06",
 "culto": "Domingo",
 "evento": "",
-"equipe": [
-{
-"funcao": "Voz",
-"nomes": "Wesley e Marianne"
-},
-{
-"funcao": "Teclado e Baixo",
-"nomes": "Andrey"
-},
-{
-"funcao": "Guitarra",
-"nomes": "Wesley"
-},
-{
-"funcao": "Violão",
-"nomes": "Samuel"
-},
-{
-"funcao": "Bateria",
-"nomes": "Daniel"
-}
-],
-"musicas": [
-{
-"titulo": "Eternamente Deus",
-"cantor": "Marianne",
-"tom": "F",
-"link": "https://www.youtube.com/watch?v=p5Ve4V3AZyY",
-"letra": "https://www.multitracks.com.br/songs/Ipalpha/Novo-Canto,-Vol.-3/Eternamente-Deus/",
-"tom_origem": "planilha"
-},
-{
-"titulo": "Efésios 1",
-"cantor": "Wesley",
-"tom": "Bb",
-"link": "https://www.youtube.com/watch?v=6UFnLQJ-Z1Q",
-"letra": "https://www.multitracks.com.br/songs/Projeto-Sola/Descanso-And-Celebracao/Efesios-1/"
-},
-{
-"titulo": "Eu vou construir",
-"cantor": "Marianne",
-"tom": "B",
-"link": "https://youtu.be/BGYpF-Jrfew",
-"letra": "https://www.letras.mus.br/juliano-son/eu-vou-construir/"
-},
-{
-"titulo": "Farás outra vez",
-"cantor": "Wesley",
-"tom": "Ab",
-"link": "https://youtu.be/ZOBIPb-6PTc",
-"letra": ""
-}
-],
-"atualizado": "2026-11-28"
+"equipe": [],
+"musicas": [],
+"atualizado": "2026-11-29"
 }
