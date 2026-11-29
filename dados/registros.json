@@ -1727,5 +1727,33 @@
 "tipo": "Quinta",
 "evento": "Culto de ação de graças",
 "no_repertorio": "Não"
+},
+{
+"data": "2026-11-29",
+"musica": "Eternamente Deus",
+"tipo": "Domingo",
+"evento": "",
+"no_repertorio": "Sim"
+},
+{
+"data": "2026-11-29",
+"musica": "Efésios 1",
+"tipo": "Domingo",
+"evento": "",
+"no_repertorio": "Sim"
+},
+{
+"data": "2026-11-29",
+"musica": "Eu vou construir",
+"tipo": "Domingo",
+"evento": "",
+"no_repertorio": "Sim"
+},
+{
+"data": "2026-11-29",
+"musica": "Do it again",
+"tipo": "Domingo",
+"evento": "",
+"no_repertorio": "Sim"
 }
 ]
