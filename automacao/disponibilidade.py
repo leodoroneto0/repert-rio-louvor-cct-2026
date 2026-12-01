@@ -18,7 +18,7 @@ import json
 
 # mesma lista do formulário (pergunta "Seu nome")
 NOMES = ['Ana', 'Andrey', 'Bia', 'Bianca', 'Cadu', 'Daniel', 'Débora', 'Léo', 'Lucas', 'Marcelo', 'Marianne',
-         'Neto', 'Nicolas', 'Pr. Levi', 'Pra. Iraci', 'Samuel', 'Talita', 'Wesley']
+         'Neto', 'Pr. Levi', 'Pra. Iraci', 'Samuel', 'Talita', 'Wesley']
 
 
 def quando(s):
