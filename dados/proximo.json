@@ -2,7 +2,24 @@
 "data": "2026-12-06",
 "culto": "Domingo",
 "evento": "",
-"equipe": [],
+"equipe": [
+{
+"funcao": "Voz",
+"nomes": "Marianne e Bia"
+},
+{
+"funcao": "Teclado e Baixo",
+"nomes": "Andrey"
+},
+{
+"funcao": "Guitarra",
+"nomes": "Neto"
+},
+{
+"funcao": "Bateria",
+"nomes": "Lucas"
+}
+],
 "musicas": [],
-"atualizado": "2026-11-29"
+"atualizado": "2026-12-01"
 }
