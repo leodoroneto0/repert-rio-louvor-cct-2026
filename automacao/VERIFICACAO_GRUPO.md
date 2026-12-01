@@ -81,6 +81,13 @@ PASSO 2B — Setlist no MultiTracks (regra do Neto)
   Em qualquer outro dia ou horário, pule o PASSO 2B inteiro (não rode o script, não abra o MultiTracks), mesmo que o repertório tenha mudado. Exceção: execução disparada manualmente quando o Neto pedir para mexer no MultiTracks.
 - Rode python3 -I automacao/setlist_status.py --repo <clone>. Se "precisa_mexer_no_multitracks" for true, siga À RISCA automacao/SETLIST_MULTITRACKS.md (criar ou corrigir o repertório "Culto DD/MM/AAAA" no MultiTracks, pelo navegador interno do app do Claude, com as músicas e os tons certos). Se for false, não abra o MultiTracks.
 
+PASSO 2C — Disponibilidade do time (regra do Neto)
+- O app tem o botão "📝 Minha disponibilidade", que abre um Google Forms do Neto ("Disponibilidade – Louvor CCT"): cada integrante escolhe o nome e marca os cultos do próximo mês em que NÃO pode ser escalado. As respostas ficam só na planilha dele; NUNCA grave respostas no repositório (ele é público) nem as mostre no site.
+- Em toda execução, no navegador do app, leia o CSV publicado (fetch na página do site, que aceita CORS): https://docs.google.com/spreadsheets/d/e/2PACX-1vR8nZmztfCBZgdTiREmBp43pX7pbIbDyJpDm7yiEWf50Bq5_dzAEhsDGKdQLtkTC-0h6h8dRrxwev41/pub?gid=2105135219&single=true&output=csv&t=<timestamp>. Salve o texto em /tmp/disp.csv e rode: python3 -I automacao/disponibilidade.py --csv /tmp/disp.csv --saida /mnt/user-data/outputs/ds/disponibilidade_<AAAAMMDDHHMMSS>.json --desde <dia 1 do mês atual>.
+- Se o resultado mudou desde a última vez (compare com o arquivo do dataset "disponibilidade" do dashboard), suba o arquivo novo (upload_asset; confira o sha256) e atualize o dataset "disponibilidade" (db_get para a versão, depois db_write update com ifVersion, source.url com a URL real do upload e updated {at, by}). Nunca faça upload e db_write em paralelo.
+- Resposta nova NÃO gera aviso pelo bot (o Neto vê no dashboard), a não ser que ele peça.
+- As datas do formulário são as do PRÓXIMO mês. Quando a escala de um mês for postada no grupo, troque as opções da pergunta "Em quais cultos você NÃO pode?" pelos cultos do mês seguinte (domingos no formato "Dom 03/01", mais quintas/especiais já anunciados), mantendo "Posso em todos" por último. Edite em https://docs.google.com/forms/d/1G9rxlKOxbgyVrnpOsh7E6efeIpchsjF11ZZddvjokM4/edit (conta Google do Neto já logada no navegador do app; se pedir login, NÃO digite senha: avise o Neto e siga).
+
 PASSO 3 — Decidir o aviso (parte A)
 Conta como novidade relevante (postada dentro da janela):
 - repertório novo ou alterado (músicas, tons, quem canta, links) de um culto dos próximos 7 dias em que o Neto está escalado;
