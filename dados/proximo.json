@@ -20,6 +20,36 @@
 "nomes": "Lucas"
 }
 ],
-"musicas": [],
-"atualizado": "2026-12-01"
+"musicas": [
+{
+"titulo": "Rooftops",
+"cantor": "Bia",
+"tom": "",
+"link": "https://youtu.be/PLIKjKRU0YY",
+"letra": "https://www.multitracks.com.br/songs/Jesus-Culture/Come-Away-(Live)/Rooftops/"
+},
+{
+"titulo": "❓ A definir",
+"letra": "",
+"cantor": "",
+"tom": "",
+"link": ""
+},
+{
+"titulo": "Santo pra Sempre (Holy Forever)",
+"cantor": "Marianne",
+"tom": "E",
+"link": "https://www.youtube.com/watch?v=VhdAZ2aQtBk",
+"letra": "https://www.multitracks.com.br/songs/Ana-Nobrega/Bendirei/Santo-Pra-Sempre/",
+"tom_origem": "planilha"
+},
+{
+"titulo": "❓ A definir",
+"letra": "",
+"cantor": "",
+"tom": "",
+"link": ""
+}
+],
+"atualizado": "2026-12-02"
 }
