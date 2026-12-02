@@ -2,11 +2,48 @@
  "_obs": "Cultos do PRÓXIMO mês para o calendário 'Minha disponibilidade' do app. O 'rotulo' tem que ser IGUAL à opção da pergunta 'Em quais cultos você NÃO pode?' do Google Forms (entry.783294231). Nomes iguais à pergunta 'Seu nome' (entry.39061433).",
  "mes": "2027-01",
  "cultos": [
-  {"data": "2027-01-03", "rotulo": "Dom 03/01"},
-  {"data": "2027-01-10", "rotulo": "Dom 10/01"},
-  {"data": "2027-01-17", "rotulo": "Dom 17/01"},
-  {"data": "2027-01-24", "rotulo": "Dom 24/01"},
-  {"data": "2027-01-31", "rotulo": "Dom 31/01"}
+  {
+   "data": "2027-01-03",
+   "rotulo": "Dom 03/01"
+  },
+  {
+   "data": "2027-01-10",
+   "rotulo": "Dom 10/01"
+  },
+  {
+   "data": "2027-01-17",
+   "rotulo": "Dom 17/01"
+  },
+  {
+   "data": "2027-01-24",
+   "rotulo": "Dom 24/01"
+  },
+  {
+   "data": "2027-01-28",
+   "rotulo": "Qui 28/01"
+  },
+  {
+   "data": "2027-01-31",
+   "rotulo": "Dom 31/01"
+  }
  ],
- "nomes": ["Ana", "Andrey", "Bia", "Bianca", "Cadu", "Daniel", "Débora", "Léo", "Lucas", "Marcelo", "Marianne", "Neto", "Pr. Levi", "Pra. Iraci", "Samuel", "Talita", "Wesley"]
+ "nomes": [
+  "Ana",
+  "Andrey",
+  "Bia",
+  "Bianca",
+  "Cadu",
+  "Daniel",
+  "Débora",
+  "Léo",
+  "Lucas",
+  "Marcelo",
+  "Marianne",
+  "Neto",
+  "Pr. Levi",
+  "Pra. Iraci",
+  "Samuel",
+  "Talita",
+  "Wesley"
+ ]
 }
