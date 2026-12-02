@@ -79,7 +79,7 @@
   .dp-box{border:1px solid var(--line);border-radius:var(--r);padding:12px;margin-top:10px;max-width:420px}
   .dp-box label{display:block;font-size:13px;color:var(--muted);margin:8px 0 4px}
   .dp-box select,.dp-box textarea{font:inherit;font-size:15px;width:100%;color:var(--fg);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:8px}
-  .dp-mes{font-weight:600;text-align:center;margin:12px 0 6px;text-transform:capitalize}
+  .dp-mes{font-weight:600;text-align:center;margin:12px 0 6px}
   .dp-cal{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;text-align:center}
   .dp-cal .wd{font-size:11px;color:var(--muted);padding:2px 0}
   .dp-cal .d{aspect-ratio:1;display:flex;align-items:center;justify-content:center;border-radius:50%;font-size:14px;color:var(--muted);opacity:.45}
@@ -444,7 +444,8 @@ if ('serviceWorker' in navigator) window.addEventListener('load', () => navigato
     try { const s = localStorage.getItem('cct-disp-nome'); if (s) nome.value = s; } catch (e) {}
     f.appendChild(nome);
     const [ano, mes] = String(cfg.mes).split('-').map(Number);
-    f.appendChild(mk('div', 'dp-mes', new Date(ano, mes - 1, 1).toLocaleDateString('pt-BR', { month: 'long', year: 'numeric' })));
+    const nomeMes = ['janeiro', 'fevereiro', 'março', 'abril', 'maio', 'junho', 'julho', 'agosto', 'setembro', 'outubro', 'novembro', 'dezembro'][mes - 1];
+    f.appendChild(mk('div', 'dp-mes', nomeMes.charAt(0).toUpperCase() + nomeMes.slice(1) + ' de ' + ano));
     const cal = mk('div', 'dp-cal');
     for (const w of ['D', 'S', 'T', 'Q', 'Q', 'S', 'S']) cal.appendChild(mk('div', 'wd', w));
     const primeiro = new Date(ano, mes - 1, 1).getDay(), dias = new Date(ano, mes, 0).getDate();
