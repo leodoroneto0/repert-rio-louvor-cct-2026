@@ -76,7 +76,22 @@
   .px-eq div{padding:3px 0} .px-eq b{font-weight:500;color:var(--muted)} .px-m{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:6px 0;border-bottom:1px solid var(--line)} .px-m:last-child{border-bottom:0}
   .px-m .who{color:var(--muted)} .px-m a{color:inherit;text-decoration:none} .px-m a:hover{text-decoration:underline} .px-tom{background:color-mix(in srgb,var(--c2) 18%,transparent);border-radius:999px;padding:0 10px;font-size:12px;white-space:nowrap}
   .px-r{display:inline-flex;align-items:center;gap:6px;flex:none} .px-m a.px-letra{font-size:12px;border:1px solid var(--line);border-radius:999px;padding:0 10px;white-space:nowrap;text-decoration:none} .px-m a.px-letra:hover{background:color-mix(in srgb,var(--c2) 12%,transparent);text-decoration:none}
-  #px-disp iframe{width:100%;height:1150px;border:0;border-radius:12px;background:#fff}
+  .dp-box{border:1px solid var(--line);border-radius:var(--r);padding:12px;margin-top:10px;max-width:420px}
+  .dp-box label{display:block;font-size:13px;color:var(--muted);margin:8px 0 4px}
+  .dp-box select,.dp-box textarea{font:inherit;font-size:15px;width:100%;color:var(--fg);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:8px}
+  .dp-mes{font-weight:600;text-align:center;margin:12px 0 6px;text-transform:capitalize}
+  .dp-cal{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;text-align:center}
+  .dp-cal .wd{font-size:11px;color:var(--muted);padding:2px 0}
+  .dp-cal .d{aspect-ratio:1;display:flex;align-items:center;justify-content:center;border-radius:50%;font-size:14px;color:var(--muted);opacity:.45}
+  .dp-cal button.d{opacity:1;color:var(--fg);font:inherit;font-size:15px;font-weight:600;border:2px solid var(--c2);background:color-mix(in srgb,var(--c2) 14%,transparent);cursor:pointer;padding:0}
+  .dp-cal button.d.off{border-color:var(--c5);background:var(--c5);color:#fff}
+  .dp-leg{font-size:12px;color:var(--muted);margin-top:8px;display:flex;gap:12px;flex-wrap:wrap}
+  .dp-leg i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:4px;vertical-align:middle}
+  .dp-res{font-size:14px;margin-top:8px}
+  .dp-env{margin-top:12px;width:100%;justify-content:center;font-weight:600;background:var(--c2);color:#fff;border-color:var(--c2)}
+  .dp-env:disabled{opacity:.6;cursor:default}
+  .dp-msg{margin-top:10px;font-size:14px;padding:8px 10px;border-radius:8px}
+  .dp-msg.ok{background:color-mix(in srgb,var(--c2) 16%,transparent)} .dp-msg.err{background:color-mix(in srgb,var(--c5) 16%,transparent)}
   .px-acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px} .px-btn{font:inherit;font-size:14px;color:var(--fg);background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:6px 14px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:6px} .px-btn:hover{background:color-mix(in srgb,var(--c2) 12%,transparent)}
   .px-aviso{margin-top:10px;font-size:13.5px;padding:8px 12px;border-radius:var(--r);background:color-mix(in srgb,var(--c4) 16%,transparent)}
   .esc-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,210px),1fr));gap:10px;margin-top:12px} .esc-c{border:1px solid var(--line);border-radius:var(--r);padding:10px 12px;font-size:13.5px;line-height:1.65} .esc-c .t{font-weight:600;margin-bottom:4px} .esc-c b{font-weight:500;color:var(--muted)} .esc-c .x{font-size:12px;color:var(--muted);margin-top:4px}
@@ -408,15 +423,70 @@ if ('serviceWorker' in navigator) window.addEventListener('load', () => navigato
   });
 })();
 
-// regra do Neto: o pessoal informa pelo app os dias em que não pode ser escalado (Google Forms dele; respostas só ele vê)
+// regra do Neto: o pessoal informa pelo app, num calendário, os dias em que não pode ser escalado. A resposta vai para o Google Forms dele (mesmas respostas/planilha; só ele vê)
 (function () {
-  const FORM = 'https://docs.google.com/forms/d/e/1FAIpQLScn46Rqno23915xI3sdISnZGtbzK3C5J6MEZ77fMWDneCItMA/viewform?embedded=true';
+  const POST = 'https://docs.google.com/forms/d/e/1FAIpQLScn46Rqno23915xI3sdISnZGtbzK3C5J6MEZ77fMWDneCItMA/formResponse';
+  const E_NOME = 'entry.39061433', E_CULTOS = 'entry.783294231', E_OBS = 'entry.1974816688';
   const btn = document.getElementById('px-dispbtn'), box = document.getElementById('px-disp');
   if (!btn || !box) return;
+  const mk = (tag, cls, txt) => { const e = document.createElement(tag); if (cls) e.className = cls; if (txt != null) e.textContent = txt; return e; };
+  let montado = false;
+  async function montar() {
+    montado = true;
+    let cfg;
+    try { cfg = await (await fetch('dados/disponibilidade_cultos.json?t=' + Date.now(), { cache: 'no-store' })).json(); }
+    catch (e) { box.appendChild(mk('div', 'dp-msg err', 'Não consegui carregar os cultos agora. Tente de novo mais tarde.')); montado = false; return; }
+    const sel = new Set();
+    const f = mk('div', 'dp-box');
+    f.appendChild(mk('label', '', 'Seu nome'));
+    const nome = mk('select'); nome.appendChild(new Option('Escolha…', ''));
+    for (const n of cfg.nomes || []) nome.appendChild(new Option(n, n));
+    try { const s = localStorage.getItem('cct-disp-nome'); if (s) nome.value = s; } catch (e) {}
+    f.appendChild(nome);
+    const [ano, mes] = String(cfg.mes).split('-').map(Number);
+    f.appendChild(mk('div', 'dp-mes', new Date(ano, mes - 1, 1).toLocaleDateString('pt-BR', { month: 'long', year: 'numeric' })));
+    const cal = mk('div', 'dp-cal');
+    for (const w of ['D', 'S', 'T', 'Q', 'Q', 'S', 'S']) cal.appendChild(mk('div', 'wd', w));
+    const primeiro = new Date(ano, mes - 1, 1).getDay(), dias = new Date(ano, mes, 0).getDate();
+    for (let i = 0; i < primeiro; i++) cal.appendChild(mk('div'));
+    const porData = new Map((cfg.cultos || []).map((c) => [c.data, c]));
+    const res = mk('div', 'dp-res');
+    const atualiza = () => { const l = (cfg.cultos || []).filter((c) => sel.has(c.rotulo)).map((c) => c.rotulo); res.textContent = l.length ? '❌ Não posso: ' + l.join(', ') : '✅ Nenhum dia marcado = posso em todos os cultos.'; };
+    for (let d = 1; d <= dias; d++) {
+      const iso = cfg.mes + '-' + String(d).padStart(2, '0'), c = porData.get(iso);
+      if (!c) { cal.appendChild(mk('div', 'd', String(d))); continue; }
+      const b = mk('button', 'd', String(d)); b.type = 'button'; b.title = c.rotulo; b.setAttribute('aria-pressed', 'false');
+      b.addEventListener('click', () => { const on = !sel.has(c.rotulo); if (on) sel.add(c.rotulo); else sel.delete(c.rotulo); b.classList.toggle('off', on); b.setAttribute('aria-pressed', String(on)); atualiza(); });
+      cal.appendChild(b);
+    }
+    f.appendChild(cal);
+    const leg = mk('div', 'dp-leg'); const l1 = mk('span'); const i1 = mk('i'); i1.style.background = 'var(--c2)'; l1.append(i1, 'dia de culto'); const l2 = mk('span'); const i2 = mk('i'); i2.style.background = 'var(--c5)'; l2.append(i2, 'não posso (toque para marcar)'); leg.append(l1, l2); f.appendChild(leg);
+    atualiza(); f.appendChild(res);
+    f.appendChild(mk('label', '', 'Observação (opcional)'));
+    const obs = mk('textarea'); obs.rows = 2; f.appendChild(obs);
+    const env = mk('button', 'px-btn dp-env', 'Enviar'); env.type = 'button'; f.appendChild(env);
+    const msg = mk('div', 'dp-msg'); msg.hidden = true; f.appendChild(msg);
+    env.addEventListener('click', async () => {
+      msg.hidden = false;
+      if (!nome.value) { msg.className = 'dp-msg err'; msg.textContent = 'Escolha o seu nome antes de enviar.'; return; }
+      const p = new URLSearchParams(); p.append(E_NOME, nome.value);
+      const l = (cfg.cultos || []).filter((c) => sel.has(c.rotulo)).map((c) => c.rotulo);
+      (l.length ? l : ['Posso em todos']).forEach((v) => p.append(E_CULTOS, v));
+      if (obs.value.trim()) p.append(E_OBS, obs.value.trim());
+      env.disabled = true; env.textContent = 'Enviando…';
+      try {
+        await fetch(POST, { method: 'POST', mode: 'no-cors', body: p });
+        try { localStorage.setItem('cct-disp-nome', nome.value); } catch (e) {}
+        msg.className = 'dp-msg ok'; msg.textContent = '✅ Resposta enviada! Obrigado, ' + nome.value + '. Se mudar algo, é só enviar de novo (vale a última).';
+      } catch (e) { msg.className = 'dp-msg err'; msg.textContent = 'Não consegui enviar. Confira a internet e tente de novo.'; }
+      env.disabled = false; env.textContent = 'Enviar';
+    });
+    box.appendChild(f);
+  }
   btn.addEventListener('click', () => {
     const abrir = box.hidden; box.hidden = !abrir; btn.setAttribute('aria-expanded', String(abrir));
     btn.textContent = abrir ? '🔼 Fechar disponibilidade' : '📝 Minha disponibilidade';
-    if (abrir && !box.querySelector('iframe')) { const f = document.createElement('iframe'); f.src = FORM; f.loading = 'lazy'; f.title = 'Minha disponibilidade'; box.appendChild(f); }
+    if (abrir && !montado) montar();
   });
 })();
 </script>
