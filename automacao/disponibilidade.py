@@ -7,8 +7,8 @@ Uso:
   python3 -I automacao/disponibilidade.py --csv /tmp/disp.csv --saida /mnt/user-data/outputs/ds/disponibilidade_<ts>.json
 
 A planilha de respostas é PRIVADA (não publicada; regra do Neto, 04/12). Leia o CSV no navegador do app do Claude, logado na conta
-Google do Neto: abra a planilha (docs.google.com/spreadsheets/d/1Mf3sQfILLJd1Mlgqmj2RUaAkg9Z0i3GJNdJKvqftriI) e, nessa aba, rode
-  await (await fetch('/spreadsheets/d/1Mf3sQfILLJd1Mlgqmj2RUaAkg9Z0i3GJNdJKvqftriI/gviz/tq?tqx=out:csv&gid=2105135219&t='+Date.now(),{credentials:'include'})).text()
+Google do Neto: abra a planilha (docs.google.com/spreadsheets/d/1AuT5p1HKDHA3PINmiy7I9S6yZPEGOm8-PoyHvqfVrBs) e, nessa aba, rode
+  await (await fetch('/spreadsheets/d/1AuT5p1HKDHA3PINmiy7I9S6yZPEGOm8-PoyHvqfVrBs/gviz/tq?tqx=out:csv&gid=745259823&t='+Date.now(),{credentials:'include'})).text()
 NUNCA publique a planilha na web nem coloque respostas/motivos no repositório (público).
 Formulário (para editar as datas do mês): https://docs.google.com/forms/d/1G9rxlKOxbgyVrnpOsh7E6efeIpchsjF11ZZddvjokM4/edit
 """
