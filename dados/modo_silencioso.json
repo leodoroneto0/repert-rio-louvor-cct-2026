@@ -1,0 +1,6 @@
+{
+ "_obs": "Períodos em que o Neto está fora (regra do Neto, 04/12/2026). Ver automacao/MODO_SILENCIOSO.md.",
+ "periodos": [
+  {"inicio": "2026-12-12", "fim": "2026-12-16"}
+ ]
+}

@@ -1,4 +1,6 @@
 💤 DOMINGO DE DIA — ECONOMIA DE LIMITE (regra do Neto; vale antes de tudo, inclusive antes do bloco abaixo)
+
+ANTES DE AVISAR O NETO PELO BOT: leia automacao/MODO_SILENCIOSO.md (avisos não urgentes ficam guardados quando ele está fora).
 - O domingo à noite é o fim do ciclo semanal de limite do Neto (o limite renova segunda às 22h). Para sobrar limite para a troca do culto no domingo à noite, no domingo de dia esta tarefa não gasta à toa.
 - Rode no Bash: TZ=America/Sao_Paulo date '+%u %H %F'. Se hoje NÃO for domingo (%u diferente de 7) ou a hora for 19 ou mais, ignore esta seção e siga normalmente a partir do bloco abaixo.
 - Se for domingo antes das 19h: chame add_repo com owner "leodoroneto0", repo "repert-rio-louvor-cct-2026", access "push", clone como ela indicar (git clone --depth 1 ...) e leia dados/proximo.json. Se a "data" for hoje E o repertório já estiver completo ("musicas" com 4 ou mais músicas, todas com "titulo", "cantor" e "tom" preenchidos), ENCERRE IMEDIATAMENTE com o resumo de uma linha "Domingo: repertório já completo, verificação pulada para economizar limite". Não abra o Telegram, não chame mais nenhuma ferramenta e não envie nada.

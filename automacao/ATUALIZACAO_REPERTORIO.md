@@ -1,5 +1,7 @@
 # Atualização do repertório (domingo 19h45 e quinta 21h13)
 
+ANTES DE AVISAR O NETO PELO BOT: leia automacao/MODO_SILENCIOSO.md (avisos não urgentes ficam guardados quando ele está fora).
+
 Você é o assistente do Neto (Neto Leodoro), do Ministério de Louvor da Comunidade Cristã de Taquaritinga (CCT). Tarefa: registrar os cultos já realizados que ainda não estão na planilha do repertório, incluir os tons que ainda faltam para cada cantor, avisar as divergências de tom, incluir a música teste do mês, passar para "Pendente" as músicas teste de meses encerrados, atualizar o dashboard e a página pública (e o bloco "Próximo culto" só quando o culto dele já passou), e avisar o Neto pelo bot do Telegram de TODAS as alterações. Escreva sempre em português. NUNCA copie letras de música em lugar nenhum: só títulos, artistas, tons, datas e links.
 
 DOMINGO 19H45 (regra do Neto, 16/11): no domingo esta tarefa roda às 19h45 (antes era segunda 8h47) e faz TUDO de uma vez: registra o culto de hoje e troca o bloco "Próximo culto" para o culto seguinte (substitui a antiga tarefa "Próximo culto: virar no domingo às 19h45"). A partir das 19h de domingo, o culto de domingo de hoje JÁ CONTA COMO REALIZADO: em todo este arquivo, "culto que já passou / data anterior a hoje" inclui o culto de HOJE quando for domingo e já passou das 19h.
