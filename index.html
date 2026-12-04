@@ -452,7 +452,7 @@ if ('serviceWorker' in navigator) window.addEventListener('load', () => navigato
     for (let i = 0; i < primeiro; i++) cal.appendChild(mk('div'));
     const porData = new Map((cfg.cultos || []).map((c) => [c.data, c]));
     const res = mk('div', 'dp-res');
-    const atualiza = () => { const l = (cfg.cultos || []).filter((c) => sel.has(c.rotulo)).map((c) => c.rotulo); res.textContent = l.length ? '❌ Não posso: ' + l.join(', ') : '✅ Nenhum dia marcado = posso em todos os cultos.'; };
+    const atualiza = () => { const l = (cfg.cultos || []).filter((c) => sel.has(c.rotulo)).map((c) => c.rotulo); res.textContent = l.length ? '❌ Não posso: ' + l.join(', ') : '✅ Nenhum dia marcado = posso em todos os cultos.'; if (window.dpLbl) window.dpLbl.textContent = l.length ? 'Motivo (obrigatório para os dias marcados)' : 'Observação'; };
     for (let d = 1; d <= dias; d++) {
       const iso = cfg.mes + '-' + String(d).padStart(2, '0'), c = porData.get(iso);
       if (!c) { cal.appendChild(mk('div', 'd', String(d))); continue; }
@@ -463,13 +463,15 @@ if ('serviceWorker' in navigator) window.addEventListener('load', () => navigato
     f.appendChild(cal);
     const leg = mk('div', 'dp-leg'); const l1 = mk('span'); const i1 = mk('i'); i1.style.background = 'var(--c2)'; l1.append(i1, 'dia de culto'); const l2 = mk('span'); const i2 = mk('i'); i2.style.background = 'var(--c5)'; l2.append(i2, 'não posso (toque para marcar)'); leg.append(l1, l2); f.appendChild(leg);
     atualiza(); f.appendChild(res);
-    f.appendChild(mk('label', '', 'Observação (opcional)'));
+    const lblObs = mk('label', '', 'Observação'); f.appendChild(lblObs); window.dpLbl = lblObs; atualiza();
     const obs = mk('textarea'); obs.rows = 2; f.appendChild(obs);
     const env = mk('button', 'px-btn dp-env', 'Enviar'); env.type = 'button'; f.appendChild(env);
     const msg = mk('div', 'dp-msg'); msg.hidden = true; f.appendChild(msg);
     env.addEventListener('click', async () => {
       msg.hidden = false;
       if (!nome.value) { msg.className = 'dp-msg err'; msg.textContent = 'Escolha o seu nome antes de enviar.'; return; }
+      // regra do Neto: com dia indisponível marcado, o motivo é obrigatório
+      if (sel.size && !obs.value.trim()) { msg.className = 'dp-msg err'; msg.textContent = 'Escreva o motivo dos dias em que você não pode.'; obs.focus(); return; }
       const p = new URLSearchParams(); p.append(E_NOME, nome.value);
       const l = (cfg.cultos || []).filter((c) => sel.has(c.rotulo)).map((c) => c.rotulo);
       (l.length ? l : ['Posso em todos']).forEach((v) => p.append(E_CULTOS, v));
