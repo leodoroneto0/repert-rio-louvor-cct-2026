@@ -17,6 +17,7 @@ import csv
 import datetime
 import io
 import json
+import os
 
 # mesma lista do formulário (pergunta "Seu nome")
 NOMES = ['Ana', 'Andrey', 'Bia', 'Bianca', 'Cadu', 'Daniel', 'Débora', 'Léo', 'Lucas', 'Marcelo', 'Marianne',
@@ -35,6 +36,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--csv', required=True)
     ap.add_argument('--saida', required=True)
+    ap.add_argument('--repo', default='.', help='pasta do repositório (lê dados/disponibilidade_cultos.json)')
     ap.add_argument('--desde', default='', help='ignora respostas antes desta data (AAAA-MM-DD), p.ex. de um mês anterior')
     a = ap.parse_args()
     linhas = list(csv.reader(io.StringIO(open(a.csv, encoding='utf8').read())))
@@ -51,6 +53,25 @@ def main():
             ultimas[nome] = {'nome': nome, 'respondeu': 'Sim', 'enviado': em,
                              'nao_pode': 'Pode em todos' if dias == ['Posso em todos'] or not dias else ', '.join(d for d in dias if d != 'Posso em todos'),
                              'obs': (r[3] if len(r) > 3 else '').strip()}
+    # REGRA DO NETO (04/12/2026): o Pr. Levi NUNCA pode no SEGUNDO DOMINGO do mês (culto de Ceia, precisa estar liberado),
+    # mesmo que não responda nada; se ele mandar outras datas, valem as dele + o segundo domingo.
+    try:
+        cfg = json.load(open(os.path.join(a.repo, 'dados/disponibilidade_cultos.json'), encoding='utf8'))
+        doms = sorted((c for c in cfg['cultos'] if c['rotulo'].startswith('Dom')), key=lambda c: c['data'])
+        seg = doms[1]['rotulo'] if len(doms) > 1 else ''
+    except (OSError, ValueError, KeyError):
+        seg = ''
+    if seg:
+        MOT = 'culto de Ceia, precisa estar liberado'
+        lv = ultimas.get('Pr. Levi')
+        if not lv:
+            ultimas['Pr. Levi'] = {'nome': 'Pr. Levi', 'respondeu': 'Sim', 'enviado': '', 'nao_pode': seg, 'obs': seg + ': ' + MOT + ' (regra fixa; ele não respondeu)'}
+        else:
+            dias = [] if lv['nao_pode'] == 'Pode em todos' else [d.strip() for d in lv['nao_pode'].split(',') if d.strip()]
+            if seg not in dias:
+                dias.append(seg)
+                lv['obs'] = ((lv['obs'] + ' · ') if lv['obs'] else '') + seg + ': ' + MOT + ' (regra fixa)'
+            lv['nao_pode'] = ', '.join(sorted(dias, key=lambda d: d[4:6] + d[7:9] if len(d) > 8 else d))
     rows = [ultimas.get(n) or {'nome': n, 'respondeu': 'Não', 'enviado': '', 'nao_pode': '', 'obs': ''} for n in NOMES]
     rows += [v for k, v in ultimas.items() if k not in NOMES]
     json.dump(rows, open(a.saida, 'w', encoding='utf8'), ensure_ascii=False, indent=1)
