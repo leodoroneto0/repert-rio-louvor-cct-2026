@@ -24,7 +24,7 @@
 {
 "titulo": "Rooftops",
 "cantor": "Bia",
-"tom": "",
+"tom": "D",
 "link": "https://youtu.be/PLIKjKRU0YY",
 "letra": "https://www.multitracks.com.br/songs/Jesus-Culture/Come-Away-(Live)/Rooftops/"
 },
@@ -33,24 +33,22 @@
 "cantor": "Marianne",
 "tom": "Ab",
 "link": "https://www.youtube.com/watch?v=eO9dUp5goWo",
-"letra": "https://www.multitracks.com.br/songs/Felipe-Rodrigues/Primeira-Essencia/Primeira-Essencia/",
-"tom_origem": "planilha"
+"letra": "https://www.multitracks.com.br/songs/Felipe-Rodrigues/Primeira-Essencia/Primeira-Essencia/"
 },
 {
 "titulo": "Santo pra Sempre (Holy Forever)",
 "cantor": "Marianne",
 "tom": "E",
 "link": "https://www.youtube.com/watch?v=VhdAZ2aQtBk",
-"letra": "https://www.multitracks.com.br/songs/Ana-Nobrega/Bendirei/Santo-Pra-Sempre/",
-"tom_origem": "planilha"
+"letra": "https://www.multitracks.com.br/songs/Ana-Nobrega/Bendirei/Santo-Pra-Sempre/"
 },
 {
-"titulo": "❓ A definir",
-"letra": "",
-"cantor": "",
-"tom": "",
-"link": ""
+"titulo": "Sublime",
+"cantor": "Bia",
+"tom": "Eb",
+"link": "https://www.youtube.com/watch?v=7GWZwO0MdsY",
+"letra": "https://www.multitracks.com.br/songs/fhop-music/Meia-Noite/Sublime/"
 }
 ],
-"atualizado": "2026-12-02"
+"atualizado": "2026-12-03"
 }
