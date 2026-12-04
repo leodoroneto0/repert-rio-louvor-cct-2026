@@ -6,8 +6,10 @@ As respostas ficam só na planilha Google dele; este script NÃO grava nada no r
 Uso:
   python3 -I automacao/disponibilidade.py --csv /tmp/disp.csv --saida /mnt/user-data/outputs/ds/disponibilidade_<ts>.json
 
-O CSV é lido no navegador do app (fetch na URL abaixo, com &t=<timestamp> para não vir do cache):
-  https://docs.google.com/spreadsheets/d/e/2PACX-1vR8nZmztfCBZgdTiREmBp43pX7pbIbDyJpDm7yiEWf50Bq5_dzAEhsDGKdQLtkTC-0h6h8dRrxwev41/pub?gid=2105135219&single=true&output=csv
+A planilha de respostas é PRIVADA (não publicada; regra do Neto, 04/12). Leia o CSV no navegador do app do Claude, logado na conta
+Google do Neto: abra a planilha (docs.google.com/spreadsheets/d/1Mf3sQfILLJd1Mlgqmj2RUaAkg9Z0i3GJNdJKvqftriI) e, nessa aba, rode
+  await (await fetch('/spreadsheets/d/1Mf3sQfILLJd1Mlgqmj2RUaAkg9Z0i3GJNdJKvqftriI/gviz/tq?tqx=out:csv&gid=2105135219&t='+Date.now(),{credentials:'include'})).text()
+NUNCA publique a planilha na web nem coloque respostas/motivos no repositório (público).
 Formulário (para editar as datas do mês): https://docs.google.com/forms/d/1G9rxlKOxbgyVrnpOsh7E6efeIpchsjF11ZZddvjokM4/edit
 """
 import argparse
