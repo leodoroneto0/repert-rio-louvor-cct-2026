@@ -1,54 +1,33 @@
 {
-"data": "2026-12-06",
+"data": "2026-12-13",
 "culto": "Domingo",
 "evento": "",
 "equipe": [
 {
 "funcao": "Voz",
-"nomes": "Marianne e Bia"
+"nomes": "Ana"
 },
 {
-"funcao": "Teclado e Baixo",
-"nomes": "Andrey"
+"funcao": "Voz e Teclado",
+"nomes": "Leonardo"
 },
 {
 "funcao": "Guitarra",
-"nomes": "Neto"
+"nomes": "Nicolas"
+},
+{
+"funcao": "Violão",
+"nomes": "Samuel"
+},
+{
+"funcao": "Baixo",
+"nomes": "Andrey"
 },
 {
 "funcao": "Bateria",
-"nomes": "Lucas"
+"nomes": "Cadu"
 }
 ],
-"musicas": [
-{
-"titulo": "Rooftops",
-"cantor": "Bia",
-"tom": "D",
-"link": "https://youtu.be/PLIKjKRU0YY",
-"letra": "https://www.multitracks.com.br/songs/Jesus-Culture/Come-Away-(Live)/Rooftops/"
-},
-{
-"titulo": "Primeira essência",
-"cantor": "Marianne",
-"tom": "Ab",
-"link": "https://www.youtube.com/watch?v=eO9dUp5goWo",
-"letra": "https://www.multitracks.com.br/songs/Felipe-Rodrigues/Primeira-Essencia/Primeira-Essencia/"
-},
-{
-"titulo": "Santo pra Sempre (Holy Forever)",
-"cantor": "Marianne",
-"tom": "E",
-"link": "https://www.youtube.com/watch?v=VhdAZ2aQtBk",
-"letra": "https://www.multitracks.com.br/songs/Ana-Nobrega/Bendirei/Santo-Pra-Sempre/"
-},
-{
-"titulo": "Sublime",
-"cantor": "Bia",
-"tom": "Eb",
-"link": "https://www.youtube.com/watch?v=7GWZwO0MdsY",
-"letra": "https://www.multitracks.com.br/songs/fhop-music/Meia-Noite/Sublime/"
-}
-],
-"atualizado": "2026-12-03"
+"musicas": [],
+"atualizado": "2026-12-06"
 }
