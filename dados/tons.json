@@ -1148,7 +1148,7 @@
 {
 "musica": "Sublime",
 "cantor": "Bia",
-"tom": "D",
+"tom": "Eb",
 "origem": "Repertório base"
 },
 {
@@ -1797,6 +1797,12 @@
 "musica": "Do it again",
 "cantor": "Wesley",
 "tom": "Ab",
+"origem": "Repertório base"
+},
+{
+"musica": "Rooftops",
+"cantor": "Bia",
+"tom": "D",
 "origem": "Repertório base"
 }
 ]
