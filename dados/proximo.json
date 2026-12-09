@@ -28,6 +28,30 @@
 "nomes": "Cadu"
 }
 ],
-"musicas": [],
-"atualizado": "2026-12-06"
+"musicas": [
+{
+"titulo": "Teu amor não falha",
+"cantor": "Ana",
+"tom": "C",
+"link": "https://www.youtube.com/watch?v=2jx1MORHuxo",
+"letra": "https://www.multitracks.com.br/songs/Jesus-Culture/Jesus-Culture-em-Portugu%C3%AAs/Teu-Amor-N%C3%A3o-Falha/",
+"tom_origem": "planilha"
+},
+{
+"titulo": "❓ A definir",
+"cantor": "",
+"tom": "",
+"link": "",
+"letra": ""
+},
+{
+"titulo": "Tudo é perda",
+"cantor": "Léo",
+"tom": "G",
+"link": "https://www.youtube.com/watch?v=qxzQR5uwWsk",
+"letra": "https://www.multitracks.com.br/songs/Felipe-Rodrigues/Tudo-E-Perda/Tudo-E-Perda/",
+"tom_origem": "planilha"
+}
+],
+"atualizado": "2026-12-09"
 }
