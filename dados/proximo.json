@@ -38,20 +38,26 @@
 "tom_origem": "planilha"
 },
 {
-"titulo": "❓ A definir",
-"cantor": "",
-"tom": "",
-"link": "",
-"letra": ""
+"titulo": "Rooftops",
+"cantor": "Ana",
+"tom": "E",
+"link": "https://youtu.be/PLIKjKRU0YY",
+"letra": "https://www.multitracks.com.br/songs/Jesus-Culture/Come-Away-(Live)/Rooftops/"
 },
 {
 "titulo": "Tudo é perda",
 "cantor": "Léo",
 "tom": "G",
 "link": "https://www.youtube.com/watch?v=qxzQR5uwWsk",
-"letra": "https://www.multitracks.com.br/songs/Felipe-Rodrigues/Tudo-E-Perda/Tudo-E-Perda/",
-"tom_origem": "planilha"
+"letra": "https://www.multitracks.com.br/songs/Felipe-Rodrigues/Tudo-E-Perda/Tudo-E-Perda/"
+},
+{
+"titulo": "Eu vou construir",
+"cantor": "Léo",
+"tom": "G",
+"link": "https://youtu.be/BGYpF-Jrfew",
+"letra": "https://www.letras.mus.br/juliano-son/eu-vou-construir/"
 }
 ],
-"atualizado": "2026-12-09"
+"atualizado": "2026-12-10"
 }
