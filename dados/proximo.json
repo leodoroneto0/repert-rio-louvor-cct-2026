@@ -1,63 +1,8 @@
 {
-"data": "2026-12-13",
+"data": "2026-12-20",
 "culto": "Domingo",
-"evento": "",
-"equipe": [
-{
-"funcao": "Voz",
-"nomes": "Ana"
-},
-{
-"funcao": "Voz e Teclado",
-"nomes": "Leonardo"
-},
-{
-"funcao": "Guitarra",
-"nomes": "Nicolas"
-},
-{
-"funcao": "Violão",
-"nomes": "Samuel"
-},
-{
-"funcao": "Baixo",
-"nomes": "Andrey"
-},
-{
-"funcao": "Bateria",
-"nomes": "Cadu"
-}
-],
-"musicas": [
-{
-"titulo": "Teu amor não falha",
-"cantor": "Ana",
-"tom": "C",
-"link": "https://www.youtube.com/watch?v=2jx1MORHuxo",
-"letra": "https://www.multitracks.com.br/songs/Jesus-Culture/Jesus-Culture-em-Portugu%C3%AAs/Teu-Amor-N%C3%A3o-Falha/",
-"tom_origem": "planilha"
-},
-{
-"titulo": "Rooftops",
-"cantor": "Ana",
-"tom": "E",
-"link": "https://youtu.be/PLIKjKRU0YY",
-"letra": "https://www.multitracks.com.br/songs/Jesus-Culture/Come-Away-(Live)/Rooftops/"
-},
-{
-"titulo": "Tudo é perda",
-"cantor": "Léo",
-"tom": "G",
-"link": "https://www.youtube.com/watch?v=qxzQR5uwWsk",
-"letra": "https://www.multitracks.com.br/songs/Felipe-Rodrigues/Tudo-E-Perda/Tudo-E-Perda/"
-},
-{
-"titulo": "Eu vou construir",
-"cantor": "Léo",
-"tom": "G",
-"link": "https://youtu.be/BGYpF-Jrfew",
-"letra": "https://www.letras.mus.br/juliano-son/eu-vou-construir/"
-}
-],
-"atualizado": "2026-12-10"
+"evento": "Noite dos Clássicos / Especial de Natal",
+"equipe": [],
+"musicas": [],
+"atualizado": "2026-12-14"
 }
