@@ -1,8 +1,29 @@
 {
-"data": "2026-12-20",
+"data": "2026-12-27",
 "culto": "Domingo",
-"evento": "Noite dos Clássicos / Especial de Natal",
-"equipe": [],
+"evento": "",
+"equipe": [
+{
+"funcao": "Voz",
+"nomes": "Débora e Pra. Iraci"
+},
+{
+"funcao": "Guitarra",
+"nomes": "Wesley"
+},
+{
+"funcao": "Violão",
+"nomes": "Samuel"
+},
+{
+"funcao": "Baixo",
+"nomes": "Marcelo"
+},
+{
+"funcao": "Bateria",
+"nomes": "Daniel"
+}
+],
 "musicas": [],
-"atualizado": "2026-12-14"
+"atualizado": "2026-12-21"
 }
