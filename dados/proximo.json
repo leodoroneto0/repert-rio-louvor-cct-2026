@@ -5,7 +5,7 @@
 "equipe": [
 {
 "funcao": "Voz",
-"nomes": "Débora e Pra. Iraci"
+"nomes": "Débora e Bia"
 },
 {
 "funcao": "Guitarra",
@@ -24,6 +24,36 @@
 "nomes": "Daniel"
 }
 ],
-"musicas": [],
-"atualizado": "2026-12-21"
+"musicas": [
+{
+"titulo": "Casa",
+"cantor": "Bia",
+"tom": "",
+"link": "https://youtu.be/OMRcMT1THaU",
+"letra": ""
+},
+{
+"titulo": "Bondade de Deus",
+"cantor": "Débora",
+"tom": "",
+"link": "https://www.youtube.com/watch?v=n0FBb6hnwTo",
+"letra": "https://www.multitracks.com.br/songs/Bethel-Music/Victory/Goodness-of-God/"
+},
+{
+"titulo": "Tu és + Águas purificadoras",
+"cantor": "Bia",
+"tom": "",
+"link": "https://youtu.be/YXnQ02HYB1w?si=XdNcRyTaGStQCvpn",
+"letra": "https://www.multitracks.com.br/songs/fhop-music/A-Boa-Parte/Tu-Es-Aguas-Purificadoras/"
+},
+{
+"titulo": "Majestade",
+"cantor": "Débora",
+"tom": "E",
+"link": "https://www.youtube.com/watch?v=e5gIy7FWwxM",
+"letra": "https://www.letras.mus.br/ministerio-isaac/majestade/",
+"tom_origem": "planilha"
+}
+],
+"atualizado": "2026-12-24"
 }
