@@ -13,7 +13,7 @@ Se algo falhar, imprime {"status": "erro", "etapa": ..., "detalhe": ...} e sai c
 """
 import argparse, datetime, hashlib, json, os, shutil, subprocess, sys, time
 
-ARQS = ['dados/proximo.json', 'dados/proximo_linhas.json', 'dados/letras.json', 'dados/escala.json', 'index.html']
+ARQS = ['dados/proximo.json', 'dados/proximo_linhas.json', 'dados/letras.json', 'dados/escala.json', 'dados/avisos.json', 'index.html']
 
 
 def git(repo, *args, check=True):

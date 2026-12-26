@@ -549,7 +549,7 @@ def gerar_linhas(repo):
     p = carregar(os.path.join(d, 'proximo.json'), None) or {}
     esc = carregar(os.path.join(d, 'escala.json'), None) or {}
     vazio = {'funcao': '', 'nomes': '', 'titulo': '', 'cantor': '', 'tom': '', 'tom_origem': '', 'link': '', 'letra': '',
-             'esc_mes': '', 'esc_data': '', 'esc_culto': '', 'esc_evento': '', 'esc_extra': ''}
+             'esc_mes': '', 'esc_data': '', 'esc_culto': '', 'esc_evento': '', 'esc_extra': '', 'aviso_ate': ''}
     base = dict(vazio, data=p.get('data', ''), culto=p.get('culto', ''), evento=p.get('evento', ''), atualizado=p.get('atualizado', ''))
     mus = lambda m: {'titulo': m.get('titulo', ''), 'cantor': m.get('cantor', ''), 'tom': m.get('tom', ''),
                      'tom_origem': m.get('tom_origem', ''), 'link': m.get('link', ''), 'letra': m.get('letra', '')}
@@ -565,6 +565,10 @@ def gerar_linhas(repo):
     if especiais:
         n0 = max(4, len(normais))
         linhas += [dict(base, parte='musica', ordem=n0 + i + 1, **dict(mus(m), titulo=rot(m))) for i, m in enumerate(especiais)]
+    # avisos do ministério (dados/avisos.json): aparecem no topo do próximo culto até a data "ate" (o site e o dashboard escondem os vencidos)
+    for i, a in enumerate(carregar(os.path.join(d, 'avisos.json'), []) or []):
+        if a.get('texto'):
+            linhas.append(dict(base, parte='aviso', ordem=500 + i, titulo=a['texto'], aviso_ate=a.get('ate', '')))
     # escala do mês (botão "Ver escala de <mês>")
     k = 0
     for c in esc.get('cultos', []):
@@ -587,6 +591,8 @@ def gerar_html(repo):
     reg = [{k: x.get(k, '') for k in ('data', 'musica', 'tipo', 'evento')} for x in carregar(os.path.join(d, 'registros.json'), [])]
     prox = carregar(os.path.join(d, 'proximo.json'), None)
     esc = carregar(os.path.join(d, 'escala.json'), None)
+    if prox is not None:
+        prox = dict(prox, avisos=[a for a in (carregar(os.path.join(d, 'avisos.json'), []) or []) if a.get('texto')])
     j = lambda o: json.dumps(o, ensure_ascii=False).replace('</', '<\\/')
     hoje = datetime.date.today().strftime('%d/%m/%Y')
     logo = open(os.path.join(repo, 'automacao', 'logo.b64')).read().strip()
