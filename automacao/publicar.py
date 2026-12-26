@@ -46,7 +46,7 @@ def so_data_mudou(repo):
         return x
 
     # index.html é gerado a partir desses dados: basta comparar os JSON sem o campo "atualizado"
-    return all(sem_data(antes(c)) == sem_data(agora(c)) for c in ('dados/proximo.json', 'dados/letras.json', 'dados/escala.json'))
+    return all(sem_data(antes(c)) == sem_data(agora(c)) for c in ('dados/proximo.json', 'dados/letras.json', 'dados/escala.json', 'dados/avisos.json'))
 
 
 def main():
