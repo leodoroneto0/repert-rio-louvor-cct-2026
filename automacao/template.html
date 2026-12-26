@@ -93,7 +93,7 @@
   .dp-msg{margin-top:10px;font-size:14px;padding:8px 10px;border-radius:8px}
   .dp-msg.ok{background:color-mix(in srgb,var(--c2) 16%,transparent)} .dp-msg.err{background:color-mix(in srgb,var(--c5) 16%,transparent)}
   .px-acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px} .px-btn{font:inherit;font-size:14px;color:var(--fg);background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:6px 14px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:6px} .px-btn:hover{background:color-mix(in srgb,var(--c2) 12%,transparent)}
-  .px-avs{margin:0 0 12px;display:flex;flex-direction:column;gap:6px} .px-av{font-size:14px;padding:8px 12px;border-radius:var(--r);border-left:3px solid var(--c4);background:color-mix(in srgb,var(--c4) 14%,transparent)}
+  .px-avs{margin:0 0 12px;display:flex;flex-direction:column;gap:6px} .px-cores{display:flex;gap:6px;margin-top:6px} .px-cores span{width:26px;height:26px;border-radius:6px;border:1px solid var(--line)} .px-av{font-size:14px;padding:8px 12px;border-radius:var(--r);border-left:3px solid var(--c4);background:color-mix(in srgb,var(--c4) 14%,transparent)}
   .px-aviso{margin-top:10px;font-size:13.5px;padding:8px 12px;border-radius:var(--r);background:color-mix(in srgb,var(--c4) 16%,transparent)}
   .esc-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,210px),1fr));gap:10px;margin-top:12px} .esc-c{border:1px solid var(--line);border-radius:var(--r);padding:10px 12px;font-size:13.5px;line-height:1.65} .esc-c .t{font-weight:600;margin-bottom:4px} .esc-c b{font-weight:500;color:var(--muted)} .esc-c .x{font-size:12px;color:var(--muted);margin-top:4px}
   .esc-c.passou{opacity:.5} .esc-c.prox{border:2px solid var(--c2)} .esc-tag{background:color-mix(in srgb,var(--c2) 18%,transparent);border-radius:999px;padding:0 8px;font-size:11.5px;font-weight:500;margin-left:6px}
@@ -215,7 +215,7 @@ const PROX = __PROX__;
   // avisos do ministério (somem sozinhos depois da data "ate")
   const hojeISO = new Date(Date.now() - new Date().getTimezoneOffset() * 60000).toISOString().slice(0, 10);
   const avs = (PROX.avisos || []).filter(a => a.texto && (!a.ate || a.ate >= hojeISO));
-  if (avs.length) { const ab = document.getElementById('px-avs'); ab.hidden = false; for (const a of avs) { const el = document.createElement('div'); el.className = 'px-av'; el.textContent = '📢 ' + a.texto; ab.appendChild(el); } }
+  if (avs.length) { const ab = document.getElementById('px-avs'); ab.hidden = false; for (const a of avs) { const el = document.createElement('div'); el.className = 'px-av'; el.textContent = '📢 ' + a.texto; if (Array.isArray(a.cores) && a.cores.length) { const cs = document.createElement('div'); cs.className = 'px-cores'; for (const c of a.cores) { if (!/^#[0-9a-fA-F]{6}$/.test(c)) continue; const sw = document.createElement('span'); sw.style.background = c; sw.title = c; cs.appendChild(sw); } el.appendChild(cs); } ab.appendChild(el); } }
   const eq = document.getElementById('px-eq');
   for (const e of PROX.equipe || []) { const d = document.createElement('div'); const b = document.createElement('b'); b.textContent = e.funcao + ': '; d.append(b, document.createTextNode(e.nomes)); eq.appendChild(d); }
   const rp = document.getElementById('px-rep');

@@ -549,7 +549,7 @@ def gerar_linhas(repo):
     p = carregar(os.path.join(d, 'proximo.json'), None) or {}
     esc = carregar(os.path.join(d, 'escala.json'), None) or {}
     vazio = {'funcao': '', 'nomes': '', 'titulo': '', 'cantor': '', 'tom': '', 'tom_origem': '', 'link': '', 'letra': '',
-             'esc_mes': '', 'esc_data': '', 'esc_culto': '', 'esc_evento': '', 'esc_extra': '', 'aviso_ate': ''}
+             'esc_mes': '', 'esc_data': '', 'esc_culto': '', 'esc_evento': '', 'esc_extra': '', 'aviso_ate': '', 'aviso_cores': ''}
     base = dict(vazio, data=p.get('data', ''), culto=p.get('culto', ''), evento=p.get('evento', ''), atualizado=p.get('atualizado', ''))
     mus = lambda m: {'titulo': m.get('titulo', ''), 'cantor': m.get('cantor', ''), 'tom': m.get('tom', ''),
                      'tom_origem': m.get('tom_origem', ''), 'link': m.get('link', ''), 'letra': m.get('letra', '')}
@@ -568,7 +568,7 @@ def gerar_linhas(repo):
     # avisos do ministério (dados/avisos.json): aparecem no topo do próximo culto até a data "ate" (o site e o dashboard escondem os vencidos)
     for i, a in enumerate(carregar(os.path.join(d, 'avisos.json'), []) or []):
         if a.get('texto'):
-            linhas.append(dict(base, parte='aviso', ordem=500 + i, titulo=a['texto'], aviso_ate=a.get('ate', '')))
+            linhas.append(dict(base, parte='aviso', ordem=500 + i, titulo=a['texto'], aviso_ate=a.get('ate', ''), aviso_cores=' '.join(a.get('cores', []) or [])))
     # escala do mês (botão "Ver escala de <mês>")
     k = 0
     for c in esc.get('cultos', []):
