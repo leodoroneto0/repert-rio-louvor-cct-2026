@@ -30,19 +30,19 @@
 "cantor": "Bia",
 "tom": "",
 "link": "https://youtu.be/OMRcMT1THaU",
-"letra": ""
+"letra": "https://www.letras.mus.br/palavrantiga/1255789/"
 },
 {
 "titulo": "Bondade de Deus",
 "cantor": "Débora",
-"tom": "",
+"tom": "Eb",
 "link": "https://www.youtube.com/watch?v=n0FBb6hnwTo",
 "letra": "https://www.multitracks.com.br/songs/Bethel-Music/Victory/Goodness-of-God/"
 },
 {
 "titulo": "Tu és + Águas purificadoras",
 "cantor": "Bia",
-"tom": "",
+"tom": "D",
 "link": "https://youtu.be/YXnQ02HYB1w?si=XdNcRyTaGStQCvpn",
 "letra": "https://www.multitracks.com.br/songs/fhop-music/A-Boa-Parte/Tu-Es-Aguas-Purificadoras/"
 },
@@ -51,9 +51,8 @@
 "cantor": "Débora",
 "tom": "E",
 "link": "https://www.youtube.com/watch?v=e5gIy7FWwxM",
-"letra": "https://www.letras.mus.br/ministerio-isaac/majestade/",
-"tom_origem": "planilha"
+"letra": "https://www.letras.mus.br/ministerio-isaac/majestade/"
 }
 ],
-"atualizado": "2026-12-24"
+"atualizado": "2026-12-26"
 }
