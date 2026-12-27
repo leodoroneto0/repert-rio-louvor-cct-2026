@@ -71,6 +71,12 @@ Neto às vezes pede para criar antes com o que já tem): aí mantenha-o igual ao
    aceitarem o convite) → "Atualizar Repertório". Quem saiu da escala: ⊖ do lado direito. Quem não está no MultiTracks
    (ex.: Daniel, Pra. Iraci) fica de fora sem aviso. NÃO use "Notificar Time"/"Email Team" nem "Adicionar Todas as
    Pessoas". Na organização pessoal não há pessoas.
+4b2. CLICK E PAD, SEMPRE A ÚLTIMA (regra do Neto, 27/12/2026): nos cultos em que o NETO está na escala, o último item do
+   setlist é sempre "120 BPM 4/4" no tom E (só click e pad; ele usa com o Ableton). Vale para qualquer repertório, nas
+   duas organizações, e fica depois da música da Ceia. O setlist_status.py já põe esse item no fim de "musicas" quando o
+   Neto está na equipe; quando ele não está, não inclua. Ele não é música do repertório: não entra no site, na planilha
+   nem no registro do culto. Se uma música for adicionada depois, remova e recoloque este item para ele voltar ao fim.
+   Se não achar exatamente "120 BPM 4/4", não escolha outra parecida nem compre: avise o Neto.
 4c. Música SEM TOM ainda (só quando o setlist já existe e o Neto pediu para manter): adicione no tom original que o
    MultiTracks sugere e diga no aviso que o tom é provisório; corrija quando o grupo postar o tom.
 4d. Item que não é música (ex.: click "70BPM 4/4" que o Neto pôs no lugar de uma música fora do MultiTracks): se a música

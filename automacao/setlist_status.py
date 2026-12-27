@@ -3,7 +3,7 @@
 Uso: python3 -I automacao/setlist_status.py --repo <clone>            -> imprime o status (JSON)
      python3 -I automacao/setlist_status.py --repo <clone> --marcar   -> grava dados/setlist_mt.json (depois de conferir o MultiTracks)
 """
-import argparse, json, os
+import argparse, json, os, re
 
 ap = argparse.ArgumentParser()
 ap.add_argument('--repo', required=True)
@@ -17,6 +17,10 @@ especiais = [m for m in ms if m.get('momento')]
 lista = [{'titulo': m['titulo'], 'tom': m.get('tom', ''), 'momento': m.get('momento', '')} for m in normais + especiais
          if m.get('titulo') and not m['titulo'].startswith('❓')]
 equipe = [e.get('funcao', '') + ': ' + e.get('nomes', '') for e in p.get('equipe', [])]
+# regra do Neto (27/12/2026): nos cultos em que ele está na escala, a última música do setlist é sempre a de só click e pad
+neto = any(re.search(r'\bneto\b', e.get('nomes', ''), re.I) for e in p.get('equipe', []))
+if neto and lista:
+    lista.append({'titulo': '120 BPM 4/4', 'tom': 'E', 'momento': 'click e pad (sempre a última)'})
 vagas = [m for m in ms if not m.get('titulo') or m['titulo'].startswith('❓')]
 sem_tom = [m['titulo'] for m in ms if m not in vagas and not m.get('tom')]
 ceia_falta = 'ceia' in (p.get('evento') or '').lower() and not especiais
