@@ -1853,5 +1853,33 @@
 "tipo": "Domingo",
 "evento": "Noite dos Clássicos / Especial de Natal",
 "no_repertorio": "Outro"
+},
+{
+"data": "2026-12-27",
+"musica": "Casa",
+"tipo": "Domingo",
+"evento": "",
+"no_repertorio": "Sim"
+},
+{
+"data": "2026-12-27",
+"musica": "Bondade de Deus",
+"tipo": "Domingo",
+"evento": "",
+"no_repertorio": "Sim"
+},
+{
+"data": "2026-12-27",
+"musica": "Tu és + Águas purificadoras",
+"tipo": "Domingo",
+"evento": "",
+"no_repertorio": "Sim"
+},
+{
+"data": "2026-12-27",
+"musica": "Majestade",
+"tipo": "Domingo",
+"evento": "",
+"no_repertorio": "Sim"
 }
 ]
