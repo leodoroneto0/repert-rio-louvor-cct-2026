@@ -216,6 +216,9 @@ def editar_tons(tmp, strings, mudancas, base):
     return feitos, divergentes
 
 
+OUTROS = set()  # textos de cultos sem repertório do ministério (no_repertorio "Outro"): não entram no ranking
+
+
 def editar_xlsx(caminho, cultos_novos, mudancas_tons=None, base=frozenset()):
     """Acrescenta os cultos na aba Registros (sheet3.xml) e as músicas novas ao ranking (Tabela8)."""
     tmp = tempfile.mkdtemp()
@@ -276,7 +279,8 @@ def editar_xlsx(caminho, cultos_novos, mudancas_tons=None, base=frozenset()):
 
     # ranking (Tabela8 em J4:K...): conta tudo de novo e acrescenta músicas que ainda não estão nele
     todas = [valor(celulas(x).get('C', '')) for x in range(3, ultima_nova + 1)]
-    todas = [t for t in todas if t]
+    outros_k = {chave(o) for o in OUTROS}
+    todas = [t for t in todas if t and chave(t) not in outros_k]
     contagem = {}
     for t in todas:
         contagem[chave(t)] = contagem.get(chave(t), 0) + 1
@@ -300,7 +304,7 @@ def editar_xlsx(caminho, cultos_novos, mudancas_tons=None, base=frozenset()):
             definir(fim_tab, 'K', f'<c r="K{fim_tab}" s="20"><f>COUNTIF($C$3:$C$582,J{fim_tab})</f><v>{contagem.get(chave(t), 0)}</v></c>')
     # reordena o ranking: mais tocada primeiro; empates em ordem alfabética; posições em sequência (1, 2, 3...)
     nomes_rank = [valor(celulas(x).get('J', '')) for x in range(5, fim_tab + 1)]
-    nomes_rank = [n for n in nomes_rank if n]
+    nomes_rank = [n for n in nomes_rank if n and chave(n) not in outros_k]
     alfa = lambda n: unicodedata.normalize('NFKD', n).encode('ascii', 'ignore').decode().lower()
     nomes_rank.sort(key=lambda n: (-contagem.get(chave(n), 0), alfa(n)))
     for i, nome in enumerate(nomes_rank):
@@ -588,7 +592,7 @@ def gerar_html(repo):
     t = open(os.path.join(repo, 'automacao', 'template.html'), encoding='utf8').read()
     rep = carregar(os.path.join(d, 'repertorio.json'), [])
     tons = carregar(os.path.join(d, 'tons.json'), [])
-    reg = [{k: x.get(k, '') for k in ('data', 'musica', 'tipo', 'evento')} for x in carregar(os.path.join(d, 'registros.json'), [])]
+    reg = [{k: x.get(k, '') for k in ('data', 'musica', 'tipo', 'evento', 'no_repertorio')} for x in carregar(os.path.join(d, 'registros.json'), [])]
     prox = carregar(os.path.join(d, 'proximo.json'), None)
     esc = carregar(os.path.join(d, 'escala.json'), None)
     if prox is not None:
@@ -663,6 +667,7 @@ def main():
                 incluir_teste(a.xlsx, t)
                 mover_para_fim(a.xlsx)  # Stand By continua no fim, abaixo da música teste
 
+    OUTROS.update(x['musica'] for x in reg if x.get('no_repertorio') == 'Outro')
     base_fixo = base - teste_set - ({teste_incluido} if teste_incluido else set())  # música em teste ainda conta como fora do repertório base
     novos = json.load(open(a.novos, encoding='utf8'))
     adicionados, ignorados, padronizados, fora = [], [], [], set()
@@ -673,6 +678,16 @@ def main():
             ignorados.append(c['data'])
             continue
         musicas = []
+        if c.get('outro'):
+            # culto sem repertório do ministério (ex.: outro ministério cantou, Noite dos Clássicos):
+            # entra como culto, com o texto no lugar das músicas, mas fica fora do ranking e das contagens de músicas
+            OUTROS.add(c['outro'].strip())
+            c2 = {'data': c['data'], 'tipo': c.get('tipo', ''), 'evento': c.get('evento', ''), 'musicas': [c['outro'].strip()]}
+            cultos_ok.append(c2)
+            reg.append({'data': c['data'], 'musica': c['outro'].strip(), 'tipo': c2['tipo'], 'evento': c2['evento'], 'no_repertorio': 'Outro'})
+            datas.add(c['data'])
+            adicionados.append(c2)
+            continue
         for item in c['musicas']:
             m = (item.get('titulo') or item.get('musica') or '') if isinstance(item, dict) else item
             m = m.strip()

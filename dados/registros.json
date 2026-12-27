@@ -1839,5 +1839,19 @@
 "tipo": "Domingo",
 "evento": "",
 "no_repertorio": "Sim"
+},
+{
+"data": "2026-06-28",
+"musica": "Ministério Isaac",
+"tipo": "Domingo",
+"evento": "Ministério Isaac",
+"no_repertorio": "Outro"
+},
+{
+"data": "2026-12-20",
+"musica": "Noite dos Clássicos / Especial de Natal",
+"tipo": "Domingo",
+"evento": "Noite dos Clássicos / Especial de Natal",
+"no_repertorio": "Outro"
 }
 ]

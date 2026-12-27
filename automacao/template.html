@@ -296,22 +296,23 @@ const pill = (cat) => el('span', 'pill cat-' + slug(cat), cat);
 // cálculos
 const base = new Set(REP.map(r => r.musica));
 const baseFixo = new Set(REP.filter(r => r.categoria !== 'Teste' && r.categoria !== 'Pendente' && r.categoria !== 'Stand By').map(r => r.musica)); // música em teste ou pendente ainda é fora do repertório base
+const REGM = REG.filter(r => r.no_repertorio !== 'Outro'); // cultos sem repertório do ministério (outro ministério, Noite dos Clássicos) contam como culto, mas não como músicas
 const rankMap = new Map();
-for (const r of REG) {
+for (const r of REGM) {
   const o = rankMap.get(r.musica) || { musica: r.musica, vezes: 0, ultima: '', fora: !baseFixo.has(r.musica) };
   o.vezes++; if (r.data > o.ultima) o.ultima = r.data; rankMap.set(r.musica, o);
 }
 const ranking = [...rankMap.values()].sort((a,b) => b.vezes - a.vezes || a.musica.localeCompare(b.musica, 'pt'));
 ranking.forEach((r,i) => { r.pos = i + 1; });
-const tocadasBase = new Set(REG.filter(r => base.has(r.musica)).map(r => r.musica));
+const tocadasBase = new Set(REGM.filter(r => base.has(r.musica)).map(r => r.musica));
 const rep = REP.map(r => ({ ...r, vezes: rankMap.get(r.musica)?.vezes || 0, ultima: rankMap.get(r.musica)?.ultima || '' }));
 const nunca = rep.filter(r => r.vezes === 0).sort((a,b) => ordem(a) - ordem(b) || a.musica.localeCompare(b.musica, 'pt'));
 const datas = new Set(REG.map(r => r.data));
 
 const set = (id, v) => { const e = document.getElementById(id); if (e) e.textContent = v; };
-set('k-cultos', datas.size); set('k-tocadas', REG.length);
+set('k-cultos', datas.size); set('k-tocadas', REGM.length);
 if (ranking[0]) { set('k-top', ranking[0].musica); set('k-topv', ranking[0].vezes); }
-set('t-base', REP.length); set('t-cultos', datas.size); set('t-tocadas', REG.length);
+set('t-base', REP.length); set('t-cultos', datas.size); set('t-tocadas', REGM.length);
 set('t-dist', rankMap.size); set('t-pct', Math.round(tocadasBase.size / base.size * 100) + '%');
 set('t-nunca', nunca.length); set('t-fora', ranking.filter(r => r.fora).length); set('n-nunca', nunca.length);
 
