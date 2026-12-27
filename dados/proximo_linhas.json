@@ -278,29 +278,6 @@
 {
 "funcao": "",
 "nomes": "",
-"titulo": "Ensaio de sábado (26/12) cancelado. Cheguem no horário para a passagem de som no domingo, sem atraso!",
-"cantor": "",
-"tom": "",
-"tom_origem": "",
-"link": "",
-"letra": "",
-"esc_mes": "",
-"esc_data": "",
-"esc_culto": "",
-"esc_evento": "",
-"esc_extra": "",
-"aviso_ate": "2026-12-27",
-"aviso_cores": "",
-"data": "2026-12-31",
-"culto": "Quinta",
-"evento": "Culto da Virada + Santa Ceia",
-"atualizado": "2026-12-27",
-"parte": "aviso",
-"ordem": 500
-},
-{
-"funcao": "",
-"nomes": "",
 "titulo": "Culto da Virada (quinta, 31/12): começa às 20h. O ensaio é no próprio dia, com chegada às 18h. Todos os cantores participam.",
 "cantor": "",
 "tom": "",
@@ -319,7 +296,7 @@
 "evento": "Culto da Virada + Santa Ceia",
 "atualizado": "2026-12-27",
 "parte": "aviso",
-"ordem": 501
+"ordem": 500
 },
 {
 "funcao": "",
@@ -342,7 +319,7 @@
 "evento": "Culto da Virada + Santa Ceia",
 "atualizado": "2026-12-27",
 "parte": "aviso",
-"ordem": 502
+"ordem": 501
 },
 {
 "funcao": "Voz",
