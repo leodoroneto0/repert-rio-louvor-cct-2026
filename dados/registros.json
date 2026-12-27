@@ -1811,5 +1811,33 @@
 "tipo": "Domingo",
 "evento": "",
 "no_repertorio": "Sim"
+},
+{
+"data": "2026-10-04",
+"musica": "Grato sou",
+"tipo": "Domingo",
+"evento": "",
+"no_repertorio": "Sim"
+},
+{
+"data": "2026-10-04",
+"musica": "Tu és Deus (A Ele)",
+"tipo": "Domingo",
+"evento": "",
+"no_repertorio": "Sim"
+},
+{
+"data": "2026-10-04",
+"musica": "Basta uma palavra",
+"tipo": "Domingo",
+"evento": "",
+"no_repertorio": "Não"
+},
+{
+"data": "2026-10-04",
+"musica": "Veja (Canta Minh'Alma)",
+"tipo": "Domingo",
+"evento": "",
+"no_repertorio": "Não"
 }
 ]
