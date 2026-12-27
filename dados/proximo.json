@@ -1,11 +1,15 @@
 {
-"data": "2026-12-27",
-"culto": "Domingo",
-"evento": "",
+"data": "2026-12-31",
+"culto": "Quinta",
+"evento": "Culto da Virada + Santa Ceia",
 "equipe": [
 {
 "funcao": "Voz",
-"nomes": "Débora e Bia"
+"nomes": "Coral CCT"
+},
+{
+"funcao": "Teclado",
+"nomes": "Pr. Levi"
 },
 {
 "funcao": "Guitarra",
@@ -13,45 +17,59 @@
 },
 {
 "funcao": "Violão",
-"nomes": "Samuel"
+"nomes": "Neto"
 },
 {
 "funcao": "Baixo",
-"nomes": "Marcelo"
+"nomes": "Andrey"
 },
 {
 "funcao": "Bateria",
-"nomes": "Daniel"
+"nomes": "Lucas"
 }
 ],
 "musicas": [
 {
-"titulo": "Casa",
-"cantor": "Bia",
+"titulo": "Eternamente Deus",
+"cantor": "Marianne",
 "tom": "F",
-"link": "https://youtu.be/OMRcMT1THaU",
-"letra": "https://www.letras.mus.br/palavrantiga/1255789/"
+"link": "https://www.youtube.com/watch?v=p5Ve4V3AZyY",
+"letra": "https://www.multitracks.com.br/songs/Ipalpha/Novo-Canto,-Vol.-3/Eternamente-Deus/"
 },
 {
-"titulo": "Bondade de Deus",
-"cantor": "Débora",
-"tom": "Eb",
-"link": "https://www.youtube.com/watch?v=n0FBb6hnwTo",
-"letra": "https://www.multitracks.com.br/songs/Bethel-Music/Victory/Goodness-of-God/"
-},
-{
-"titulo": "Tu és + Águas purificadoras",
+"titulo": "Sou Grato por seu Amor (God I'm Just Grateful)",
 "cantor": "Bia",
-"tom": "D",
-"link": "https://youtu.be/YXnQ02HYB1w?si=XdNcRyTaGStQCvpn",
-"letra": "https://www.multitracks.com.br/songs/fhop-music/A-Boa-Parte/Tu-Es-Aguas-Purificadoras/"
+"tom": "",
+"link": "https://www.youtube.com/watch?v=YbGFYaA0SbY",
+"letra": "https://www.letras.mus.br/get-worship/sou-grato-por-seu-amor/"
 },
 {
-"titulo": "Majestade",
+"titulo": "10.000 razões",
+"cantor": "Ana",
+"tom": "",
+"link": "",
+"letra": ""
+},
+{
+"titulo": "Escape",
 "cantor": "Débora",
-"tom": "E",
-"link": "https://www.youtube.com/watch?v=e5gIy7FWwxM",
-"letra": "https://www.letras.mus.br/ministerio-isaac/majestade/"
+"tom": "C",
+"link": "https://www.youtube.com/watch?v=UGeAJ3j3-B8",
+"letra": "https://www.multitracks.com.br/songs/Renascer-Praise/Escape/Escape/"
+},
+{
+"titulo": "Tudo é Teu",
+"cantor": "Léo",
+"tom": "G",
+"link": "https://www.youtube.com/watch?v=1yorXvlZd6s",
+"letra": "https://www.multitracks.com.br/songs/Drops-INA/E-Ele/Tudo-e-Teu/"
+},
+{
+"titulo": "Quem é esse?",
+"cantor": "Talita",
+"tom": "F",
+"link": "https://www.youtube.com/watch?v=0ZF5em0MTwY",
+"letra": "https://www.multitracks.com.br/songs/Julliany-Souza/Quem-E-Esse-/Quem-E-Esse-/"
 }
 ],
 "atualizado": "2026-12-27"
