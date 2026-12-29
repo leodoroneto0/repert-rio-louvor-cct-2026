@@ -4,7 +4,7 @@ Legenda: V=voz, T=teclado, G=guitarra, Vi=violão, B=baixo, Bt=bateria. VS = pla
 Quando a escala de um novo mês for postada no grupo, acrescente-a aqui no mesmo formato.
 
 ## Itápolis (para o rodízio)
-- 02/2 Marianne + Andrey · 03 Marianne + Léo (V/Vi) · 04 Bia + Neto · 05 Wesley (V/Vi) · 06 Marianne + Neto · 07 Léo (V/Vi) · 08 Bia + Andrey · 09 Marianne + Neto · 10 Talita + Wesley · 11 Ana + Andrey · 12 Bia + Samuel
+- 02/2 Marianne + Andrey · 03 Marianne + Léo (V/Vi) · 04 Bia + Neto · 05 Wesley (V/Vi) · 06 Marianne + Neto · 07 Léo (V/Vi) · 08 Bia + Andrey · 09 Marianne + Neto · 10 Talita + Wesley · 11 Ana + Andrey · 12 Bia + Samuel · 01/27 Léo (V/Vi)
 
 ## Setembro
 - 06/09 dom: V Silas, Ana | G Wesley | T Levi | Vi Silas | B Neto | Bt Lucas
@@ -33,3 +33,11 @@ Quando a escala de um novo mês for postada no grupo, acrescente-a aqui no mesmo
 - 20/12 dom: Noite dos Clássicos / Especial de Natal — sem escala
 - 27/12 dom: V Débora, Pra. Iraci | G Wesley | Vi Samuel | B Marcelo | Bt Daniel
 - 31/12 qui Culto da Virada + Santa Ceia: V Coral CCT | T Pr. Levi | G Wesley | Vi Neto | B Andrey | Bt Lucas
+
+## Janeiro 2027
+- 03/01 dom: V Pra. Iraci, Débora | T/B Andrey | G Neto / VS | Vi Bianca | Bt Cadu
+- 10/01 Santa Ceia: V Bia, Talita | T/B Andrey | G Neto / VS | Vi Samuel | Bt Cadu. Ita: V/Vi Léo
+- 17/01 dom: V/T Pr. Levi, V Marianne | G Neto / VS | Vi Bianca | B Marcelo | Bt Daniel
+- 24/01 dom: V Ana, Talita | T Léo | G Neto / VS | Vi Samuel | B Marcelo | Bt Lucas
+- 28/01 qui Fornalha: V/T Léo, V Débora | G Neto / VS | Vi Bianca | B Marcelo | Bt Daniel
+- 31/01 dom: V Bia, Marianne | T/B Andrey | G Nicolas | Vi Samuel | Bt Lucas
