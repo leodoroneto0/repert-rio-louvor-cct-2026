@@ -1,30 +1,26 @@
 {
  "_obs": "Cultos do PRÓXIMO mês para o calendário 'Minha disponibilidade' do app. O 'rotulo' tem que ser IGUAL à opção da pergunta 'Em quais cultos você NÃO pode?' do Google Forms (entry.783294231). Nomes iguais à pergunta 'Seu nome' (entry.39061433).",
- "mes": "2027-01",
+ "mes": "2027-02",
  "cultos": [
   {
-   "data": "2027-01-03",
-   "rotulo": "Dom 03/01"
+   "data": "2027-02-07",
+   "rotulo": "Dom 07/02"
   },
   {
-   "data": "2027-01-10",
-   "rotulo": "Dom 10/01"
+   "data": "2027-02-14",
+   "rotulo": "Dom 14/02"
   },
   {
-   "data": "2027-01-17",
-   "rotulo": "Dom 17/01"
+   "data": "2027-02-21",
+   "rotulo": "Dom 21/02"
   },
   {
-   "data": "2027-01-24",
-   "rotulo": "Dom 24/01"
+   "data": "2027-02-25",
+   "rotulo": "Qui 25/02"
   },
   {
-   "data": "2027-01-28",
-   "rotulo": "Qui 28/01"
-  },
-  {
-   "data": "2027-01-31",
-   "rotulo": "Dom 31/01"
+   "data": "2027-02-28",
+   "rotulo": "Dom 28/02"
   }
  ],
  "nomes": [
