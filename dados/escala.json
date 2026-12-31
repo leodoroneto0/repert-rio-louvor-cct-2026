@@ -1,125 +1,125 @@
 {
- "mes": "2026-12",
- "cultos": [
-  {
-   "data": "2026-12-06",
-   "culto": "Domingo",
-   "evento": "",
-   "equipe": [
-    {
-     "funcao": "Voz",
-     "nomes": "Marianne e Bia"
-    },
-    {
-     "funcao": "Teclado e Baixo",
-     "nomes": "Andrey"
-    },
-    {
-     "funcao": "Guitarra",
-     "nomes": "Neto"
-    },
-    {
-     "funcao": "Bateria",
-     "nomes": "Lucas"
-    }
-   ]
-  },
-  {
-   "data": "2026-12-13",
-   "culto": "Domingo",
-   "evento": "",
-   "equipe": [
-    {
-     "funcao": "Voz",
-     "nomes": "Ana"
-    },
-    {
-     "funcao": "Voz e Teclado",
-     "nomes": "Leonardo"
-    },
-    {
-     "funcao": "Guitarra",
-     "nomes": "Nicolas"
-    },
-    {
-     "funcao": "Violão",
-     "nomes": "Samuel"
-    },
-    {
-     "funcao": "Baixo",
-     "nomes": "Andrey"
-    },
-    {
-     "funcao": "Bateria",
-     "nomes": "Cadu"
-    }
-   ],
-   "extra": "Itápolis (Ceia) — Voz: Bia · Violão: Samuel"
-  },
-  {
-   "data": "2026-12-20",
-   "culto": "Domingo",
-   "evento": "Noite dos Clássicos / Especial de Natal",
-   "equipe": [],
-   "extra": "Sem escala"
-  },
-  {
-   "data": "2026-12-27",
-   "culto": "Domingo",
-   "evento": "",
-   "equipe": [
-    {
-     "funcao": "Voz",
-     "nomes": "Débora e Bia"
-    },
-    {
-     "funcao": "Guitarra",
-     "nomes": "Wesley"
-    },
-    {
-     "funcao": "Violão",
-     "nomes": "Samuel"
-    },
-    {
-     "funcao": "Baixo",
-     "nomes": "Marcelo"
-    },
-    {
-     "funcao": "Bateria",
-     "nomes": "Daniel"
-    }
-   ]
-  },
-  {
-   "data": "2026-12-31",
-   "culto": "Quinta",
-   "evento": "Culto da Virada + Santa Ceia",
-   "equipe": [
-    {
-     "funcao": "Voz",
-     "nomes": "Coral CCT"
-    },
-    {
-     "funcao": "Teclado",
-     "nomes": "Pr. Levi"
-    },
-    {
-     "funcao": "Guitarra",
-     "nomes": "Wesley"
-    },
-    {
-     "funcao": "Violão",
-     "nomes": "Neto"
-    },
-    {
-     "funcao": "Baixo",
-     "nomes": "Andrey"
-    },
-    {
-     "funcao": "Bateria",
-     "nomes": "Lucas"
-    }
-   ]
-  }
- ]
+"mes": "2026-12",
+"cultos": [
+{
+"data": "2026-12-06",
+"culto": "Domingo",
+"evento": "",
+"equipe": [
+{
+"funcao": "Voz",
+"nomes": "Marianne e Bia"
+},
+{
+"funcao": "Teclado e Baixo",
+"nomes": "Andrey"
+},
+{
+"funcao": "Guitarra",
+"nomes": "Neto"
+},
+{
+"funcao": "Bateria",
+"nomes": "Lucas"
+}
+]
+},
+{
+"data": "2026-12-13",
+"culto": "Domingo",
+"evento": "",
+"equipe": [
+{
+"funcao": "Voz",
+"nomes": "Ana"
+},
+{
+"funcao": "Voz e Teclado",
+"nomes": "Leonardo"
+},
+{
+"funcao": "Guitarra",
+"nomes": "Nicolas"
+},
+{
+"funcao": "Violão",
+"nomes": "Samuel"
+},
+{
+"funcao": "Baixo",
+"nomes": "Andrey"
+},
+{
+"funcao": "Bateria",
+"nomes": "Cadu"
+}
+],
+"extra": "Itápolis (Ceia) — Voz: Bia · Violão: Samuel"
+},
+{
+"data": "2026-12-20",
+"culto": "Domingo",
+"evento": "Noite dos Clássicos / Especial de Natal",
+"equipe": [],
+"extra": "Sem escala"
+},
+{
+"data": "2026-12-27",
+"culto": "Domingo",
+"evento": "",
+"equipe": [
+{
+"funcao": "Voz",
+"nomes": "Débora e Bia"
+},
+{
+"funcao": "Guitarra",
+"nomes": "Wesley"
+},
+{
+"funcao": "Violão",
+"nomes": "Samuel"
+},
+{
+"funcao": "Baixo",
+"nomes": "Marcelo"
+},
+{
+"funcao": "Bateria",
+"nomes": "Daniel"
+}
+]
+},
+{
+"data": "2026-12-31",
+"culto": "Quinta",
+"evento": "Culto da Virada + Santa Ceia",
+"equipe": [
+{
+"funcao": "Voz",
+"nomes": "Coral CCT"
+},
+{
+"funcao": "Teclado",
+"nomes": "Pr. Levi"
+},
+{
+"funcao": "Guitarra",
+"nomes": "Neto"
+},
+{
+"funcao": "Violão",
+"nomes": "VS"
+},
+{
+"funcao": "Baixo",
+"nomes": "Andrey"
+},
+{
+"funcao": "Bateria",
+"nomes": "Lucas"
+}
+]
+}
+]
 }

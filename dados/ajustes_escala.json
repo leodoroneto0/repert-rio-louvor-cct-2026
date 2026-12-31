@@ -1,5 +1,7 @@
 [
  {"data": "2026-11-01", "de": "Lucas", "para": "Cadu", "obs": "troca de bateria combinada fora do grupo"},
  {"data": "2026-11-08", "de": "Cadu", "para": "Lucas", "obs": "troca de bateria combinada fora do grupo"},
- {"data": "2026-12-27", "de": "Pra. Iraci", "para": "Bia", "obs": "Bia no lugar da Pra. Iraci na voz (confirmado pelo Neto em 24/12)"}
+ {"data": "2026-12-27", "de": "Pra. Iraci", "para": "Bia", "obs": "Bia no lugar da Pra. Iraci na voz (confirmado pelo Neto em 24/12)"},
+ {"data": "2026-12-31", "de": "Neto", "para": "VS", "obs": "Virada: violão no VS (pedido do Neto em 30/12)"},
+ {"data": "2026-12-31", "de": "Wesley", "para": "Neto", "obs": "Virada: Neto na guitarra (pedido do Neto em 30/12)"}
 ]
