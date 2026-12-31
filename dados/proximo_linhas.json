@@ -18,7 +18,7 @@
 "data": "2026-12-31",
 "culto": "Quinta",
 "evento": "Culto da Virada + Santa Ceia",
-"atualizado": "2026-12-27",
+"atualizado": "2026-12-30",
 "parte": "equipe",
 "ordem": 1
 },
@@ -41,7 +41,7 @@
 "data": "2026-12-31",
 "culto": "Quinta",
 "evento": "Culto da Virada + Santa Ceia",
-"atualizado": "2026-12-27",
+"atualizado": "2026-12-30",
 "parte": "equipe",
 "ordem": 2
 },
@@ -64,7 +64,7 @@
 "data": "2026-12-31",
 "culto": "Quinta",
 "evento": "Culto da Virada + Santa Ceia",
-"atualizado": "2026-12-27",
+"atualizado": "2026-12-30",
 "parte": "equipe",
 "ordem": 3
 },
@@ -87,7 +87,7 @@
 "data": "2026-12-31",
 "culto": "Quinta",
 "evento": "Culto da Virada + Santa Ceia",
-"atualizado": "2026-12-27",
+"atualizado": "2026-12-30",
 "parte": "equipe",
 "ordem": 4
 },
@@ -110,7 +110,7 @@
 "data": "2026-12-31",
 "culto": "Quinta",
 "evento": "Culto da Virada + Santa Ceia",
-"atualizado": "2026-12-27",
+"atualizado": "2026-12-30",
 "parte": "equipe",
 "ordem": 5
 },
@@ -133,7 +133,7 @@
 "data": "2026-12-31",
 "culto": "Quinta",
 "evento": "Culto da Virada + Santa Ceia",
-"atualizado": "2026-12-27",
+"atualizado": "2026-12-30",
 "parte": "equipe",
 "ordem": 6
 },
@@ -156,7 +156,7 @@
 "data": "2026-12-31",
 "culto": "Quinta",
 "evento": "Culto da Virada + Santa Ceia",
-"atualizado": "2026-12-27",
+"atualizado": "2026-12-30",
 "parte": "musica",
 "ordem": 1
 },
@@ -165,7 +165,7 @@
 "nomes": "",
 "titulo": "Sou Grato por seu Amor (God I'm Just Grateful)",
 "cantor": "Bia",
-"tom": "",
+"tom": "D",
 "tom_origem": "",
 "link": "https://www.youtube.com/watch?v=YbGFYaA0SbY",
 "letra": "https://www.letras.mus.br/get-worship/sou-grato-por-seu-amor/",
@@ -179,7 +179,7 @@
 "data": "2026-12-31",
 "culto": "Quinta",
 "evento": "Culto da Virada + Santa Ceia",
-"atualizado": "2026-12-27",
+"atualizado": "2026-12-30",
 "parte": "musica",
 "ordem": 2
 },
@@ -188,7 +188,7 @@
 "nomes": "",
 "titulo": "10.000 razões",
 "cantor": "Ana",
-"tom": "",
+"tom": "A",
 "tom_origem": "",
 "link": "",
 "letra": "https://www.letras.mus.br/junior-neguebe/10000-razoes/",
@@ -202,7 +202,7 @@
 "data": "2026-12-31",
 "culto": "Quinta",
 "evento": "Culto da Virada + Santa Ceia",
-"atualizado": "2026-12-27",
+"atualizado": "2026-12-30",
 "parte": "musica",
 "ordem": 3
 },
@@ -211,7 +211,7 @@
 "nomes": "",
 "titulo": "Escape",
 "cantor": "Débora",
-"tom": "C",
+"tom": "G",
 "tom_origem": "",
 "link": "https://www.youtube.com/watch?v=UGeAJ3j3-B8",
 "letra": "https://www.multitracks.com.br/songs/Renascer-Praise/Escape/Escape/",
@@ -225,7 +225,7 @@
 "data": "2026-12-31",
 "culto": "Quinta",
 "evento": "Culto da Virada + Santa Ceia",
-"atualizado": "2026-12-27",
+"atualizado": "2026-12-30",
 "parte": "musica",
 "ordem": 4
 },
@@ -248,7 +248,7 @@
 "data": "2026-12-31",
 "culto": "Quinta",
 "evento": "Culto da Virada + Santa Ceia",
-"atualizado": "2026-12-27",
+"atualizado": "2026-12-30",
 "parte": "musica",
 "ordem": 5
 },
@@ -257,7 +257,7 @@
 "nomes": "",
 "titulo": "Quem é esse?",
 "cantor": "Talita",
-"tom": "F",
+"tom": "E",
 "tom_origem": "",
 "link": "https://www.youtube.com/watch?v=0ZF5em0MTwY",
 "letra": "https://www.multitracks.com.br/songs/Julliany-Souza/Quem-E-Esse-/Quem-E-Esse-/",
@@ -271,7 +271,7 @@
 "data": "2026-12-31",
 "culto": "Quinta",
 "evento": "Culto da Virada + Santa Ceia",
-"atualizado": "2026-12-27",
+"atualizado": "2026-12-30",
 "parte": "musica",
 "ordem": 6
 },
@@ -294,7 +294,7 @@
 "data": "2026-12-31",
 "culto": "Quinta",
 "evento": "Culto da Virada + Santa Ceia",
-"atualizado": "2026-12-27",
+"atualizado": "2026-12-30",
 "parte": "aviso",
 "ordem": 500
 },
@@ -317,7 +317,7 @@
 "data": "2026-12-31",
 "culto": "Quinta",
 "evento": "Culto da Virada + Santa Ceia",
-"atualizado": "2026-12-27",
+"atualizado": "2026-12-30",
 "parte": "aviso",
 "ordem": 501
 },
@@ -340,7 +340,7 @@
 "data": "2026-12-31",
 "culto": "Quinta",
 "evento": "Culto da Virada + Santa Ceia",
-"atualizado": "2026-12-27",
+"atualizado": "2026-12-30",
 "parte": "escala",
 "ordem": 1001
 },
@@ -363,7 +363,7 @@
 "data": "2026-12-31",
 "culto": "Quinta",
 "evento": "Culto da Virada + Santa Ceia",
-"atualizado": "2026-12-27",
+"atualizado": "2026-12-30",
 "parte": "escala",
 "ordem": 1002
 },
@@ -386,7 +386,7 @@
 "data": "2026-12-31",
 "culto": "Quinta",
 "evento": "Culto da Virada + Santa Ceia",
-"atualizado": "2026-12-27",
+"atualizado": "2026-12-30",
 "parte": "escala",
 "ordem": 1003
 },
@@ -409,7 +409,7 @@
 "data": "2026-12-31",
 "culto": "Quinta",
 "evento": "Culto da Virada + Santa Ceia",
-"atualizado": "2026-12-27",
+"atualizado": "2026-12-30",
 "parte": "escala",
 "ordem": 1004
 },
@@ -432,7 +432,7 @@
 "data": "2026-12-31",
 "culto": "Quinta",
 "evento": "Culto da Virada + Santa Ceia",
-"atualizado": "2026-12-27",
+"atualizado": "2026-12-30",
 "parte": "escala",
 "ordem": 1005
 },
@@ -455,7 +455,7 @@
 "data": "2026-12-31",
 "culto": "Quinta",
 "evento": "Culto da Virada + Santa Ceia",
-"atualizado": "2026-12-27",
+"atualizado": "2026-12-30",
 "parte": "escala",
 "ordem": 1006
 },
@@ -478,7 +478,7 @@
 "data": "2026-12-31",
 "culto": "Quinta",
 "evento": "Culto da Virada + Santa Ceia",
-"atualizado": "2026-12-27",
+"atualizado": "2026-12-30",
 "parte": "escala",
 "ordem": 1007
 },
@@ -501,7 +501,7 @@
 "data": "2026-12-31",
 "culto": "Quinta",
 "evento": "Culto da Virada + Santa Ceia",
-"atualizado": "2026-12-27",
+"atualizado": "2026-12-30",
 "parte": "escala",
 "ordem": 1008
 },
@@ -524,7 +524,7 @@
 "data": "2026-12-31",
 "culto": "Quinta",
 "evento": "Culto da Virada + Santa Ceia",
-"atualizado": "2026-12-27",
+"atualizado": "2026-12-30",
 "parte": "escala",
 "ordem": 1009
 },
@@ -547,7 +547,7 @@
 "data": "2026-12-31",
 "culto": "Quinta",
 "evento": "Culto da Virada + Santa Ceia",
-"atualizado": "2026-12-27",
+"atualizado": "2026-12-30",
 "parte": "escala",
 "ordem": 1010
 },
@@ -570,7 +570,7 @@
 "data": "2026-12-31",
 "culto": "Quinta",
 "evento": "Culto da Virada + Santa Ceia",
-"atualizado": "2026-12-27",
+"atualizado": "2026-12-30",
 "parte": "escala",
 "ordem": 1011
 },
@@ -593,7 +593,7 @@
 "data": "2026-12-31",
 "culto": "Quinta",
 "evento": "Culto da Virada + Santa Ceia",
-"atualizado": "2026-12-27",
+"atualizado": "2026-12-30",
 "parte": "escala",
 "ordem": 1012
 },
@@ -616,7 +616,7 @@
 "data": "2026-12-31",
 "culto": "Quinta",
 "evento": "Culto da Virada + Santa Ceia",
-"atualizado": "2026-12-27",
+"atualizado": "2026-12-30",
 "parte": "escala",
 "ordem": 1013
 },
@@ -639,7 +639,7 @@
 "data": "2026-12-31",
 "culto": "Quinta",
 "evento": "Culto da Virada + Santa Ceia",
-"atualizado": "2026-12-27",
+"atualizado": "2026-12-30",
 "parte": "escala",
 "ordem": 1014
 },
@@ -662,7 +662,7 @@
 "data": "2026-12-31",
 "culto": "Quinta",
 "evento": "Culto da Virada + Santa Ceia",
-"atualizado": "2026-12-27",
+"atualizado": "2026-12-30",
 "parte": "escala",
 "ordem": 1015
 },
@@ -685,7 +685,7 @@
 "data": "2026-12-31",
 "culto": "Quinta",
 "evento": "Culto da Virada + Santa Ceia",
-"atualizado": "2026-12-27",
+"atualizado": "2026-12-30",
 "parte": "escala",
 "ordem": 1016
 },
@@ -708,7 +708,7 @@
 "data": "2026-12-31",
 "culto": "Quinta",
 "evento": "Culto da Virada + Santa Ceia",
-"atualizado": "2026-12-27",
+"atualizado": "2026-12-30",
 "parte": "escala",
 "ordem": 1017
 },
@@ -731,7 +731,7 @@
 "data": "2026-12-31",
 "culto": "Quinta",
 "evento": "Culto da Virada + Santa Ceia",
-"atualizado": "2026-12-27",
+"atualizado": "2026-12-30",
 "parte": "escala",
 "ordem": 1018
 },
@@ -754,7 +754,7 @@
 "data": "2026-12-31",
 "culto": "Quinta",
 "evento": "Culto da Virada + Santa Ceia",
-"atualizado": "2026-12-27",
+"atualizado": "2026-12-30",
 "parte": "escala",
 "ordem": 1019
 },
@@ -777,7 +777,7 @@
 "data": "2026-12-31",
 "culto": "Quinta",
 "evento": "Culto da Virada + Santa Ceia",
-"atualizado": "2026-12-27",
+"atualizado": "2026-12-30",
 "parte": "escala",
 "ordem": 1020
 },
@@ -800,7 +800,7 @@
 "data": "2026-12-31",
 "culto": "Quinta",
 "evento": "Culto da Virada + Santa Ceia",
-"atualizado": "2026-12-27",
+"atualizado": "2026-12-30",
 "parte": "escala",
 "ordem": 1021
 },
@@ -823,7 +823,7 @@
 "data": "2026-12-31",
 "culto": "Quinta",
 "evento": "Culto da Virada + Santa Ceia",
-"atualizado": "2026-12-27",
+"atualizado": "2026-12-30",
 "parte": "escala",
 "ordem": 1022
 }
