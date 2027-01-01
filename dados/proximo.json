@@ -1,15 +1,15 @@
 {
-"data": "2026-12-31",
-"culto": "Quinta",
-"evento": "Culto da Virada + Santa Ceia",
+"data": "2027-01-03",
+"culto": "Domingo",
+"evento": "",
 "equipe": [
 {
 "funcao": "Voz",
-"nomes": "Coral CCT"
+"nomes": "Pra. Iraci e Débora"
 },
 {
-"funcao": "Teclado",
-"nomes": "Pr. Levi"
+"funcao": "Teclado e Baixo",
+"nomes": "Andrey"
 },
 {
 "funcao": "Guitarra",
@@ -17,60 +17,13 @@
 },
 {
 "funcao": "Violão",
-"nomes": "VS"
-},
-{
-"funcao": "Baixo",
-"nomes": "Andrey"
+"nomes": "Bianca"
 },
 {
 "funcao": "Bateria",
-"nomes": "Lucas"
+"nomes": "Cadu"
 }
 ],
-"musicas": [
-{
-"titulo": "Eternamente Deus",
-"cantor": "Marianne",
-"tom": "F",
-"link": "https://www.youtube.com/watch?v=p5Ve4V3AZyY",
-"letra": "https://www.multitracks.com.br/songs/Ipalpha/Novo-Canto,-Vol.-3/Eternamente-Deus/"
-},
-{
-"titulo": "Sou Grato por seu Amor (God I'm Just Grateful)",
-"cantor": "Bia",
-"tom": "D",
-"link": "https://www.youtube.com/watch?v=YbGFYaA0SbY",
-"letra": "https://www.letras.mus.br/get-worship/sou-grato-por-seu-amor/"
-},
-{
-"titulo": "10.000 razões",
-"cantor": "Ana",
-"tom": "A",
-"link": "",
-"letra": "https://www.letras.mus.br/junior-neguebe/10000-razoes/"
-},
-{
-"titulo": "Escape",
-"cantor": "Débora",
-"tom": "G",
-"link": "https://www.youtube.com/watch?v=UGeAJ3j3-B8",
-"letra": "https://www.multitracks.com.br/songs/Renascer-Praise/Escape/Escape/"
-},
-{
-"titulo": "Tudo é Teu",
-"cantor": "Léo",
-"tom": "G",
-"link": "https://www.youtube.com/watch?v=1yorXvlZd6s",
-"letra": "https://www.multitracks.com.br/songs/Drops-INA/E-Ele/Tudo-e-Teu/"
-},
-{
-"titulo": "Quem é esse?",
-"cantor": "Talita",
-"tom": "E",
-"link": "https://www.youtube.com/watch?v=0ZF5em0MTwY",
-"letra": "https://www.multitracks.com.br/songs/Julliany-Souza/Quem-E-Esse-/Quem-E-Esse-/"
-}
-],
-"atualizado": "2026-12-30"
+"musicas": [],
+"atualizado": "2027-01-01"
 }
