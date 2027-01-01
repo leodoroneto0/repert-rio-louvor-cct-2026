@@ -1881,5 +1881,47 @@
 "tipo": "Domingo",
 "evento": "",
 "no_repertorio": "Sim"
+},
+{
+"data": "2026-12-31",
+"musica": "Eternamente Deus",
+"tipo": "Quinta",
+"evento": "Culto da Virada + Santa Ceia",
+"no_repertorio": "Sim"
+},
+{
+"data": "2026-12-31",
+"musica": "Sou Grato por seu Amor (God I'm Just Grateful)",
+"tipo": "Quinta",
+"evento": "Culto da Virada + Santa Ceia",
+"no_repertorio": "Sim"
+},
+{
+"data": "2026-12-31",
+"musica": "10.000 razões",
+"tipo": "Quinta",
+"evento": "Culto da Virada + Santa Ceia",
+"no_repertorio": "Não"
+},
+{
+"data": "2026-12-31",
+"musica": "Escape",
+"tipo": "Quinta",
+"evento": "Culto da Virada + Santa Ceia",
+"no_repertorio": "Sim"
+},
+{
+"data": "2026-12-31",
+"musica": "Tudo é Teu",
+"tipo": "Quinta",
+"evento": "Culto da Virada + Santa Ceia",
+"no_repertorio": "Sim"
+},
+{
+"data": "2026-12-31",
+"musica": "Quem é esse?",
+"tipo": "Quinta",
+"evento": "Culto da Virada + Santa Ceia",
+"no_repertorio": "Sim"
 }
 ]

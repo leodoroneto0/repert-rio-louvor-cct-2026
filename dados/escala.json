@@ -1,14 +1,14 @@
 {
-"mes": "2026-12",
+"mes": "2027-01",
 "cultos": [
 {
-"data": "2026-12-06",
+"data": "2027-01-03",
 "culto": "Domingo",
 "evento": "",
 "equipe": [
 {
 "funcao": "Voz",
-"nomes": "Marianne e Bia"
+"nomes": "Pra. Iraci e Débora"
 },
 {
 "funcao": "Teclado e Baixo",
@@ -19,66 +19,63 @@
 "nomes": "Neto"
 },
 {
+"funcao": "Violão",
+"nomes": "Bianca"
+},
+{
 "funcao": "Bateria",
-"nomes": "Lucas"
+"nomes": "Cadu"
 }
 ]
 },
 {
-"data": "2026-12-13",
+"data": "2027-01-10",
 "culto": "Domingo",
-"evento": "",
+"evento": "Santa Ceia",
 "equipe": [
 {
 "funcao": "Voz",
-"nomes": "Ana"
+"nomes": "Bia e Talita"
 },
 {
-"funcao": "Voz e Teclado",
-"nomes": "Leonardo"
+"funcao": "Teclado e Baixo",
+"nomes": "Andrey"
 },
 {
 "funcao": "Guitarra",
-"nomes": "Nicolas"
+"nomes": "Neto"
 },
 {
 "funcao": "Violão",
 "nomes": "Samuel"
-},
-{
-"funcao": "Baixo",
-"nomes": "Andrey"
 },
 {
 "funcao": "Bateria",
 "nomes": "Cadu"
 }
 ],
-"extra": "Itápolis (Ceia) — Voz: Bia · Violão: Samuel"
+"extra": "Itápolis — Voz e Violão: Léo"
 },
 {
-"data": "2026-12-20",
-"culto": "Domingo",
-"evento": "Noite dos Clássicos / Especial de Natal",
-"equipe": [],
-"extra": "Sem escala"
-},
-{
-"data": "2026-12-27",
+"data": "2027-01-17",
 "culto": "Domingo",
 "evento": "",
 "equipe": [
 {
+"funcao": "Voz e Teclado",
+"nomes": "Pr. Levi"
+},
+{
 "funcao": "Voz",
-"nomes": "Débora e Bia"
+"nomes": "Marianne"
 },
 {
 "funcao": "Guitarra",
-"nomes": "Wesley"
+"nomes": "Neto"
 },
 {
 "funcao": "Violão",
-"nomes": "Samuel"
+"nomes": "Bianca"
 },
 {
 "funcao": "Baixo",
@@ -91,17 +88,17 @@
 ]
 },
 {
-"data": "2026-12-31",
-"culto": "Quinta",
-"evento": "Culto da Virada + Santa Ceia",
+"data": "2027-01-24",
+"culto": "Domingo",
+"evento": "",
 "equipe": [
 {
 "funcao": "Voz",
-"nomes": "Coral CCT"
+"nomes": "Ana e Talita"
 },
 {
 "funcao": "Teclado",
-"nomes": "Pr. Levi"
+"nomes": "Léo"
 },
 {
 "funcao": "Guitarra",
@@ -109,11 +106,69 @@
 },
 {
 "funcao": "Violão",
-"nomes": "VS"
+"nomes": "Samuel"
 },
 {
 "funcao": "Baixo",
+"nomes": "Marcelo"
+},
+{
+"funcao": "Bateria",
+"nomes": "Lucas"
+}
+]
+},
+{
+"data": "2027-01-28",
+"culto": "Quinta",
+"evento": "Fornalha",
+"equipe": [
+{
+"funcao": "Voz e Teclado",
+"nomes": "Léo"
+},
+{
+"funcao": "Voz",
+"nomes": "Débora"
+},
+{
+"funcao": "Guitarra",
+"nomes": "Neto"
+},
+{
+"funcao": "Violão",
+"nomes": "Bianca"
+},
+{
+"funcao": "Baixo",
+"nomes": "Marcelo"
+},
+{
+"funcao": "Bateria",
+"nomes": "Daniel"
+}
+]
+},
+{
+"data": "2027-01-31",
+"culto": "Domingo",
+"evento": "",
+"equipe": [
+{
+"funcao": "Voz",
+"nomes": "Bia e Marianne"
+},
+{
+"funcao": "Teclado e Baixo",
 "nomes": "Andrey"
+},
+{
+"funcao": "Guitarra",
+"nomes": "Nicolas"
+},
+{
+"funcao": "Violão",
+"nomes": "Samuel"
 },
 {
 "funcao": "Bateria",
